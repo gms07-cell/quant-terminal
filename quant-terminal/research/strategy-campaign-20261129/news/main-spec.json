@@ -1,0 +1,69 @@
+{
+  "analysis_policy": "Unchanged5/10/30/60s news delays,1s placement,60s exit,10shares,1000USDC. Fixed fee and cost scenarios; independently sampled REST books with <=5s age; WS diagnostics retain every gap.",
+  "book_policy": {
+    "max_depth_age_ms": 5000,
+    "max_feed_age_ms": 25000,
+    "max_quote_age_ms": 5000,
+    "primary": "independent_rest_samples"
+  },
+  "capture": {
+    "absolute_seconds": 7200,
+    "book_interval_seconds": 2,
+    "comparison_interval_seconds": 60,
+    "custom_feature_enabled": true,
+    "discovery_seconds": 5400,
+    "heartbeat_seconds": 10,
+    "heartbeat_timeout_seconds": 25,
+    "lead_seconds": 900,
+    "max_decoded_bytes": 4000000000,
+    "max_markets": 3,
+    "max_physical_bytes": 768000000,
+    "max_reconnect_attempts": 8,
+    "max_ws_frames": 3000000,
+    "metadata_interval_seconds": 45,
+    "mode": "first_validated_primary_bracket_exclusion",
+    "paid_services": false,
+    "post_seconds": 1800,
+    "real_orders": 0,
+    "schema": "prediction-lab/announcement-window-capture-v3",
+    "source_interval_seconds": 5
+  },
+  "independent_main_release_required": true,
+  "news": {
+    "capital": "1000",
+    "delays_seconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "exit_after_entry_ms": 60000,
+    "extra_cost_per_share": [
+      "0",
+      "0.005"
+    ],
+    "fee_rates": [
+      "0",
+      "0.01",
+      "0.05",
+      "0.07"
+    ],
+    "first_public_policy": "verified_local_receipt_or_explicit_historical_declared_time_sensitivity",
+    "max_book_age_ms": 5000,
+    "placement_latency_ms": 1000,
+    "quantity": "10"
+  },
+  "paid_services": false,
+  "previous_readiness_session": "seoul-window3-canary-01",
+  "primary_source_policy": "Official AWC JSON and embedded raw identity consistency at actual receipt; independent raw/NOAA corroboration later, never backdated",
+  "prospective_campaign_policy": "New separately versioned campaign2 may apply exact original16-family catalogue and unchanged economics; one station/day remains one cluster regardless of captures",
+  "prospective_session_id": "seoul-informative-window-v3-01",
+  "purpose": "First primary-source bracket exclusion with 15-minute lead and 30-minute follow-through; retain no-event and failed attempts",
+  "real_orders": 0,
+  "registered_at_utc": "2026-11-29T02:08:03.461939+00:00",
+  "schema": "prediction-lab/announcement-window-study-v3",
+  "selection_canonical_sha256": "e4ea6698f446872d4b771351750a4fc229b72efc44cd5f729d3404d98085a4ad",
+  "selection_policy": "Same previously frozen5/6/7C markets; no replacement based on subsequent liquidity or results; fresh baseline required",
+  "selection_sha256": "e4ea6698f446872d4b771351750a4fc229b72efc44cd5f729d3404d98085a4ad",
+  "timing_policy": "5-second AWC JSON and raw polling independently;60-second NOAA; timestamps mean actual local availability, never fastest worldwide publication"
+}

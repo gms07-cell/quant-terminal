@@ -1,0 +1,220 @@
+{
+  "allow_new_paid_dependencies": false,
+  "catalogue": [
+    {
+      "adapter": "paired_quote",
+      "hypothesis": "Buy independently quoted YES and NO only when all-in combined acquisition is below par; quote discrepancy only, no locked execution claim.",
+      "id": "complete_set_discount",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Sell a fully funded complete set above par; requires verified mint/merge/collateral and two-leg execution.",
+      "id": "complete_set_premium",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Buy a complete mutually exclusive and exhaustive outcome basket below par.",
+      "id": "exclusive_basket",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Trade violations of verified event implication/payoff dominance.",
+      "id": "nested_event_dominance",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Opposite equivalent contracts across venues after verified resolution/void equivalence.",
+      "id": "cross_venue_equivalence",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "5/10/30/60-second response to a verified informative announcement.",
+      "id": "news_immediate",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Continuation after the initial verified announcement reaction.",
+      "id": "news_delayed_drift",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Forecast revision surprise relative to a previously calibrated event model.",
+      "id": "forecast_surprise",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "taker",
+      "hypothesis": "Buy the outcome whose top-five-level size imbalance exceeds0.60.",
+      "id": "book_imbalance",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "taker",
+      "hypothesis": "Buy the outcome whose size-weighted best-price microprice exceeds midpoint by0.001.",
+      "id": "microprice_pressure",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "taker",
+      "hypothesis": "Buy the outcome whose midpoint increased at least0.01 over60seconds.",
+      "id": "short_momentum",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "taker",
+      "hypothesis": "Buy the outcome whose midpoint decreased at least0.01 over60seconds.",
+      "id": "short_reversal",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "legacy",
+      "hypothesis": "Prior fixed24-hour favorite-price-mark study, reused scoped negative evidence; no new execution claim.",
+      "id": "favorite_longshot",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Funded two-sided quotes with queue, cancellation and adverse-selection evidence.",
+      "id": "passive_market_making",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Liquidity-reward quotes with independently priced matched hedge and reward-share uncertainty.",
+      "id": "reward_hedged_quotes",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    },
+    {
+      "adapter": "blocked",
+      "hypothesis": "Trade verified resolution information before payout, accounting for corrections, disputes and locked capital.",
+      "id": "resolution_convergence",
+      "origin": "new exploratory baseline; not a claimed literal paper replication"
+    }
+  ],
+  "data": {
+    "capture_source_pins": {
+      "terminal/prediction_lab/acquisition_sources.py": "622d30e3e1e56e1abb21b3b843886aa5ae128df9ec8e13916f383c336fe1c3ec",
+      "terminal/prediction_lab/event_books.py": "44395ffd5c73d1ec8d9e4a0baef078b5bf1cd17cf9eb9578f74b98f64b7bdbd3",
+      "terminal/prediction_lab/event_execution.py": "407b41ce20825151ed8a3ce342fd1103e0091e3b7be522d1b0b707b948c7e5c5",
+      "terminal/prediction_lab/event_experiments.py": "0475421a76e7c9d774121c1cc1d83c09ca3dd32240e9d5e86c2532bddf2bff85",
+      "terminal/prediction_lab/event_report.py": "84e62e86709d18aa291930545b6b27b2d474f4dead620ec4764ca31fa8aabb44",
+      "terminal/prediction_lab/event_sources.py": "04eea540baaa833c19203a6878f061c2c9d603e082458fb512f47cb9f41b3381",
+      "terminal/prediction_lab/fill_sources.py": "6cfd78d9829badbf265c5fc32e61bd64538e5ad384b8ef6d74b9a6ed1ae0a5d6",
+      "terminal/prediction_lab/pendulum.py": "470b45834f52e1680f757e1ed29faeabfa907b1fe951b13880c94d2f4e6985de",
+      "terminal/prediction_lab/reward_simulator.py": "6ecefd8d6f0fbee55ddc3a3060da8bc9f5308d9c65f6bf497e8917b1b7834f89",
+      "terminal/prediction_lab/reward_sources.py": "1b73ed7714914f0f9085aff02ee83a020c677d41dfd826b6a7b73e14c7bed3f2",
+      "terminal/prediction_lab/reward_study.py": "4972895f5089bc3c91a4882c0ac4df19a4f6624a7cc8dde29a0274be72531239",
+      "terminal/prediction_lab/window2_books.py": "9e06658a202dc543d8e28f569a4b70de821b69a633ddbc5b826fed557834c4ff",
+      "terminal/prediction_lab/window2_capture.py": "6dc91c6d44f9b53fd9c70434c20a094a2776733b910af93c3fecdf5461b58b64",
+      "terminal/prediction_lab/window2_replay.py": "03cf0227f55db06f0b8e03d56bf7b64f6a3ef8ab5292fb2f8de4aab9e59d6ca5",
+      "terminal/prediction_lab/window2_sources.py": "1cdff1b32049391a7f6d279928ba33f8a240d7a62712e09c1e8ce63a7686cc92",
+      "terminal/prediction_lab/window2_study.py": "8f332a92731b4427d470205c6f1e538254594412129bf7dafda6da77a394c49b",
+      "terminal/prediction_lab/window3_books.py": "da2777b50a50dcf0aea0c921cf150f026b2aee8f4f2d8398cbee3ba16a33efd4",
+      "terminal/prediction_lab/window3_capture.py": "1e84612439137bcf405249b8d09b31848b80cd675909a576f8eee0c164fb21b2",
+      "terminal/prediction_lab/window3_replay.py": "64e645ed2ee1092e572ee194e5edf0536bfbab5537c4cb00c84773e86b8c399c",
+      "terminal/prediction_lab/window3_selection.py": "53d6c0502ad69d507e08fba8f17388721c0c62080e468e8e976079d9dd6cb5c0",
+      "terminal/prediction_lab/window3_sources.py": "22cc8d903e6bf20d1712a95bbc01e0f3bcec2c9fb98408427cf036ea47cf24b4",
+      "terminal/prediction_lab/window3_study.py": "f54eac76614ae11a8bc142d7321bbdafda29039e73197d1faf55bf4821fb9e92",
+      "terminal/prediction_lab/window3_wire.py": "229234e9342d4ac8e4b119033b52a21bc62ad2a64f198c7b026f70fbb0d50a33",
+      "terminal/prediction_lab/window4_capture.py": "1fc5a1744030a1e7d3053eb1cb2a29bbf12e265f3d56ecb8efd5543f6fed0783",
+      "terminal/prediction_lab/window4_replay.py": "72f64699f11b70f615873f1c6726e467af37ec7119b0c7140805ec1dc535f646",
+      "terminal/prediction_lab/window4_study.py": "6fdb2acb2881f38d2fe4cadcb996d2575abb5f54249f4e273df9c44697f871bd",
+      "terminal/prediction_lab/window_capture.py": "30e1c6ddf4c582289f5b77c91eed6c861633324840abbe7eb7d8a0a601a2d3df",
+      "terminal/prediction_lab/window_replay.py": "22d6ec4e8c3a7cf60d00ee147994f84c661159b1d4b2ecf7ffb500c265c9fff0",
+      "terminal/prediction_lab/window_sources.py": "5ff8aa38cf808f894eabca3b979b661cb4f39b6154d00c6b6030149b61cb149d",
+      "terminal/prediction_lab/window_study.py": "49e090b393935d32832b9a8177f4ebb6f9abb4958f2542a1d5bc5cf91637943e",
+      "terminal/prediction_lab/window_tape.py": "43d2566b37c6ff54204d073cce71ae6a5e4a3466433c83033fc73517db48591b"
+    },
+    "capture_spec_canonical_sha256": "c417a828f13b0ccaeb80657d26160dbcf4de32fde94717e1925b204f44004e88",
+    "capture_spec_path": "research/strategy-campaign-20261129/recovery/main-spec-v4.json",
+    "classification": "prospective_new_capture_same_reused_cluster",
+    "economic_source_pins": {
+      "terminal/prediction_lab/campaign.py": "5a41999ee0bf206ffe8934bfae8447ce5adb485af79b37abd6a5cd90c0bb6c95",
+      "terminal/prediction_lab/campaign_rules.py": "566b00041e99a0c7373ffa5c6ad8423a73b83a5a6244d930cbcf7e62eeb764e3"
+    },
+    "independent_cluster_key": "station/localdate",
+    "input_pins": {
+      "docs/PREDICTION_RESULTS.md": "1ebb83fafe8048cecc7e577ce3c33773caa49bc6483810011d639c47cb022f21",
+      "output/prediction-campaigns/campaign-20261129-v1/manifest.json": "aa41118e42cd221497f2d8ca3f2707a8e4bb4a99987574245b3c6818785c8797",
+      "output/prediction-fills/datasets/macro-announcement-fills-v1/manifest.json": "33afeee5f4c7051dbfe33d7c530d5f3be55cda96702505b0cb954f5e797ff270",
+      "output/prediction-research/prediction-20261123T154855-bf1e648a/manifest.json": "11d97aac349b69f0f89534e2f470c3fdb6c5677545af11ae5be88b161169269c",
+      "output/prediction-research/prediction-20261123T154855-bf1e648a/report.json": "a6dd28be68cfe854a5dcb90f59d3e11b6c1d6ad521a13fd4af087f3c7038a4f1",
+      "output/prediction-rewards/runs/reward-20261127T185307-2467688a/manifest.json": "fa372aae5460e2640864bff6cf1661bd9c210253810f63bdb41309ef5902e586",
+      "research/pendulum-delay-20261127/evidence-manifest.json": "1aa7ea6abd94dc0717c18620253fd9151baeff1d6e341557f9315f27faf04580",
+      "research/prediction-2026-11-23/papers/literature.md": "7400c0ab687c25fd6239131a52dc73d82f51bdcb2e5c2de1f02cb9e1a3eba202",
+      "research/prediction-2026-11-23/papers/sources.json": "a3a85f364f79eff8e9c8be165ddbc7a16dfad8f03ec4aa2b818e46488d24699d",
+      "research/strategy-campaign-20261129/forward-screen/spec.json": "6a7ead549b0a3ea41113ecdeb758e2da474984ebb380e71b115a556162700a56",
+      "research/strategy-campaign-20261129/news/main-spec.json": "41787f1f4191b9d9cefdb830303c1cd7d673bfff202ac16928d9d30abee79e88",
+      "research/strategy-campaign-20261129/news/seoul-liquidity-v3-02/selection.json": "e4ea6698f446872d4b771351750a4fc229b72efc44cd5f729d3404d98085a4ad",
+      "research/strategy-campaign-20261129/recovery/main-spec-v4.json": "a85903295aa2e469144cf2275553d0401de22e2367f1a5e8df22391c00c1c15b",
+      "research/strategy-campaign-20261129/screening/spec.json": "6e2bba70ac50e2dee9511694459b6584c7b662482075430f4e4d2bcc2d0dba34"
+    },
+    "prior_campaign_id": "campaign-20261129-v1",
+    "selection_canonical_sha256": "20bd2c2c863c38865862659cfff71fd109ddc3ce9f9072b0481d40721003dda8",
+    "selection_path": "research/strategy-campaign-20261129/news/seoul-liquidity-v3-02/selection.json",
+    "window_adapter": "sealed_window4_rest",
+    "window_session": "seoul-informative-window-v4-01"
+  },
+  "design": {
+    "capital_per_case": "1000",
+    "cash_baseline_pnl": "0",
+    "decision_stride_ms": 120000,
+    "exit_after_entry_ms": 60000,
+    "extra_cost_per_share_per_leg": [
+      "0",
+      "0.005",
+      "0.01"
+    ],
+    "fee_rounding_reserve_per_leg": "0.001",
+    "imbalance_levels": 5,
+    "imbalance_threshold": "0.60",
+    "lookback_ms": 60000,
+    "max_book_age_ms": 5000,
+    "max_cases": 50000,
+    "max_metadata_age_ms": 60000,
+    "microprice_threshold": "0.001",
+    "midpoint_change_threshold": "0.01",
+    "placement_delays_ms": [
+      1000,
+      5000,
+      10000
+    ],
+    "quantities": [
+      "10",
+      "100"
+    ]
+  },
+  "evaluation": "Exact unchanged16-family economics fromv1 on newly captured observations in the same already examined station/date cluster. Retain all18fixed taker variants and blocked families. No parameter optimization or new independent holdout claim. No family can become robust or promoted; a linked actual news analysis is separate and not an extra independent event.",
+  "execution": "Conditional displayed-depth marketable taker scenarios only; no actual fills. Independent per-case1000USDC capital, not portfolio returns. Requested quantity must meet share and lowest-price notional minimum before walking. Partial fills and terminal inventory retained with0-to-par value bounds. Fee rate comes from causal exact market metadata, maker-fill rounding reserve fixed0.001 per leg. No forced liquidation if exit evidence/minima absent.",
+  "fallback_policy": "Only if the original v3 capture fails, independently reviewed v4 isolates exhausted WebSocket collection while preserving independent REST/news receipt capture, gaps and unchanged economic design. No extension or replacement of the frozen market selection.",
+  "falsification": [
+    "future-perturbation invariance before decision",
+    "positive prices without fees are insufficient",
+    "fixed1/5/10s latency and10/100share size stresses",
+    "extra0/.005/.01USDC/share/leg stresses",
+    "partial/missing exits carry0-to-par inventorybounds",
+    "all sampled periods and failures retained",
+    "leave-one-independent-event-out requires>=10clusters; blocked here",
+    "no automatic promotion/deployment"
+  ],
+  "news_link_policy": "Optional separately sealed window4 analysis must reference the identical exact session manifest and source. Verify hashes before computation. Informative-news case status is linked without rerunning or inventing another rule; primary-only availability stays distinct from later corroboration. No event remains blocked. Reward/passive fills remain unsupported.",
+  "paid_services": false,
+  "prospective_binding_policy": "Registered before normal capture begins. Exact source/selection/capture-spec hashes prebound; only this session accepted. Its sealed manifest and tape manifest are frozen into a binding artifact before computing any strategy result. No substitution, extending the event set, or economic change.",
+  "readiness": {
+    "actual_fill_evidence_required_for_execution_claim": true,
+    "global_robustness_can_pass_in_this_batch": false,
+    "minimum_independent_clusters_for_provisional_survivor": 10,
+    "required_untouched_forward_clusters": 10
+  },
+  "real_orders": 0,
+  "registered_at_utc": "2026-11-29T02:20:24.604500+00:00",
+  "schema": "prediction-lab/strategy-campaign-v2",
+  "selection": "Every pinned market and outcome; fixed decision grid after60s warmup; no profitable-case selection. One outcome per family/market/decision, highest signal score then lexicographic token tie-break. Strict two-sided causally available REST evidence. Latest invalid metadata or snapshot blocks; no earlier-good fallback."
+}

@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-11-09",
+  "selection": "Present-day surviving US-listed funds; explicitly survivorship-biased. No all-pairs search.",
+  "etfs": {
+    "SPY": {"inception": "1993-01-22", "exposure": "US large-cap equities", "source": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy"},
+    "IVV": {"inception": "2000-05-15", "exposure": "US large-cap equities", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "VTI": {"inception": "2001-05-24", "exposure": "Broad US equities", "source": "https://fund-docs.vanguard.com/F0970.pdf"},
+    "ITOT": {"inception": "2004-01-20", "exposure": "Broad US equities", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "IWM": {"inception": "2000-05-22", "exposure": "Russell 2000 small-cap equities", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "VTWO": {"inception": "2010-09-20", "exposure": "Russell 2000 small-cap equities", "source": "https://fund-docs.vanguard.com/F3351.pdf"},
+    "EFA": {"inception": "2001-08-14", "exposure": "Developed international equities", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "VEA": {"inception": "2007-07-20", "exposure": "Developed international equities", "source": "https://fund-docs.vanguard.com/F0936.pdf"},
+    "EEM": {"inception": "2003-04-07", "exposure": "Emerging-market equities", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "VWO": {"inception": "2005-03-04", "exposure": "Emerging-market equities", "source": "https://fund-docs.vanguard.com/F0964.pdf"},
+    "AGG": {"inception": "2003-09-22", "exposure": "US investment-grade aggregate bonds", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "BND": {"inception": "2007-04-03", "exposure": "US investment-grade aggregate bonds", "source": "https://fund-docs.vanguard.com/F0928.pdf"},
+    "GLD": {"inception": "2004-11-18", "exposure": "Physical gold", "source": "https://www.spdrgoldshares.com/usa/gld/"},
+    "IAU": {"inception": "2005-01-21", "exposure": "Physical gold", "source": "https://www.ishares.com/us/products/etf-investments"},
+    "VNQ": {"inception": "2004-09-23", "exposure": "US real estate", "source": "https://fund-docs.vanguard.com/F0986.pdf"},
+    "IYR": {"inception": "2000-06-12", "exposure": "US real estate", "source": "https://www.ishares.com/us/products/etf-investments"}
+  },
+  "pairs": [
+    {"y": "SPY", "x": "IVV", "rationale": "Both track the S&P 500; a close substitute control. Fee drag and distribution timing can dominate tiny deviations."},
+    {"y": "VTI", "x": "ITOT", "rationale": "Broad US equity exposure; benchmark coverage, sampling and index changes create basis risk."},
+    {"y": "IWM", "x": "VTWO", "rationale": "Both target the Russell 2000; replication, fees and historical liquidity differ."},
+    {"y": "EFA", "x": "VEA", "rationale": "Developed international equities; country and size coverage differ and have changed. A related exposure, not an identical index."},
+    {"y": "EEM", "x": "VWO", "rationale": "Emerging equities; MSCI/FTSE classifications and historical benchmark changes can weaken the relationship."},
+    {"y": "AGG", "x": "BND", "rationale": "US aggregate investment-grade bonds; float adjustment, duration, sampling and MBS holdings differ."},
+    {"y": "GLD", "x": "IAU", "rationale": "Physical gold trusts; common bullion exposure but persistent fee differences can cause drift. Trusts are exchange-traded products, not conventional equity funds."},
+    {"y": "VNQ", "x": "IYR", "rationale": "US listed real estate; REIT/non-REIT coverage, index changes and sector weights produce structural basis risk."}
+  ]
+}

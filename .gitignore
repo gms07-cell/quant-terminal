@@ -1,0 +1,28 @@
+# Python and editor files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.cache/
+.ruff_cache/
+.coverage*
+.ipynb_checkpoints/
+.DS_Store
+dist/
+build/
+
+# Local settings, downloads, databases and generated studies
+.env
+.env.*
+*.local.toml
+*.log
+*.sqlite*
+*.db
+*.pem
+*.key
+/data/
+/experiments/
+/reports/
+/research/
+/notebooks/

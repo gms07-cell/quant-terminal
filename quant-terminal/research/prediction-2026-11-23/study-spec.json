@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "study_id": "polymarket-coarse-price-event-study-v1",
+  "frozen_at": "2026-11-23T15:36:40.154589+00:00",
+  "classification": "Retrospective exploratory event study; neither untouched holdout evidence nor executable trading backtest.",
+  "dataset": {
+    "provider": "Polymarket public Gamma and Data API v2",
+    "year": 2026,
+    "sample": "Independently frozen deterministic acquisition cohort; no outcome or return selection",
+    "frequency_seconds": 10800,
+    "require_binary_yes_no": true,
+    "required_manifest_sha256": true
+  },
+  "splits": [
+    {
+      "name": "development",
+      "start": "2026-01-01T00:00:00Z",
+      "end": "2026-07-01T00:00:00Z"
+    },
+    {
+      "name": "validation",
+      "start": "2026-07-01T00:00:00Z",
+      "end": "2026-09-01T00:00:00Z"
+    },
+    {
+      "name": "evaluation",
+      "start": "2026-09-01T00:00:00Z",
+      "end": "2026-11-01T00:00:00Z"
+    }
+  ],
+  "rules": [
+    {
+      "id": "favorite_24h",
+      "name": "Favorite, 24-hour mark exit",
+      "formula": "Choose highest independently observed outcome price in inclusive [0.90,0.97]; ambiguous dual favorites are ineligible.",
+      "min_price": 0.9,
+      "max_price": 0.97,
+      "relationship": "Short-horizon adaptation of favorite-longshot research; not hold-to-settlement replication."
+    },
+    {
+      "id": "momentum_24h",
+      "name": "24-hour momentum",
+      "formula": "If YES price minus its available price 24h ago >=0.05 buy YES; if <=-0.05 buy NO; otherwise no signal.",
+      "threshold": 0.05,
+      "relationship": "New exploratory hypothesis, not a paper replication."
+    },
+    {
+      "id": "reversal_24h",
+      "name": "24-hour reversal",
+      "formula": "Opposite side of the same frozen momentum signal.",
+      "threshold": 0.05,
+      "relationship": "New exploratory hypothesis, not a paper replication."
+    }
+  ],
+  "timing": {
+    "decision_grid_seconds": 43200,
+    "lookback_seconds": 86400,
+    "holding_seconds": 86400,
+    "max_quote_age_seconds": 43200,
+    "max_fill_wait_seconds": 43200,
+    "split_boundary_reserve_seconds": 216000,
+    "max_episodes_per_market_per_rule_per_split": 1,
+    "availability": "For a normal historical bucket with positive resolution_seconds, available_at = timestamp + resolution_seconds. This conservative modeling assumption is not observed historical ingestion.",
+    "entry": "First ordinary positive-price snapshot with available_at strictly after decision, within 12h; no quote means unfilled cash.",
+    "exit": "First ordinary snapshot strictly after entry available_at +24h, within 12h and before split end. A zero normal exit price is valid.",
+    "censoring": "A filled episode without an admissible exit remains censored. No settlement timestamp or payout is invented; headline bounds retain its possible 0..1 liquidation price.",
+    "special_points": "All resolution_seconds=0 terminal/ambiguous points are excluded from signals and fills.",
+    "split_purge": "Pre-split observations may supply past-only lookback features. Last possible decision is split end minus60h; every fill/exit must remain before split end.",
+    "episode_selection": "First qualifying fixed-grid decision per market/rule/split. Entry/exit data availability cannot influence signal or decision selection."
+  },
+  "accounting": {
+    "stake_usd": 1.0,
+    "cost_per_share_per_side": [
+      0.0,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "formula": "shares = stake / (entry_price + 2*cost). Reserve shares*cost cash for exit. Final cash = shares*exit_price after both costs; PnL = final_cash-stake.",
+    "cost_interpretation": "Absolute USD per outcome share each side, joint spread/slippage/fee scenarios; not verified venue fee schedules. No rebate or interest.",
+    "risk": "Fully funded long-only outcome tokens, no short sale, no leverage; worst loss is stake. No borrowing.",
+    "benchmark": "Same eligible decision, 50% stake YES and 50% NO using independently observed prices, same delayed fill/24h exit rules/costs. Unfilled legs remain cash, censored legs retain payoff bounds. Cash return is zero.",
+    "aggregation": "Mean return per dollar allocated to each signal episode, including unfilled zero returns and censored lower/upper bounds. Also equal-weight parent-event means; dependence clustered by parent event.",
+    "not_reported": [
+      "CAGR",
+      "Sharpe",
+      "portfolio drawdown",
+      "executable arbitrage",
+      "live expected returns"
+    ]
+  },
+  "inference": {
+    "bootstrap_repetitions": 1000,
+    "seed": 20261123,
+    "confidence": 0.95,
+    "min_independent_events": 5,
+    "unit": "Parent-event cluster means, equal event weight",
+    "multiple_tests": "Three rules and four cost scenarios are reported together with no winner selection or claim of confirmatory significance."
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2609.12878v1#S5.SS2",
+      "title": "The Favorite-Longshot Bias in Prediction Markets: Evidence from Polymarket",
+      "date": "2026-09-11",
+      "section": "2.3 Eq1; 5.2",
+      "relationship": "Probability-band hypothesis and caution that later transaction marks are not executable sale proceeds; event aggregation matters."
+    },
+    {
+      "url": "https://dspace.networks.imdea.org/handle/20.500.12761/2105",
+      "title": "Actionable Signals in Prediction Markets",
+      "date": "2026-11",
+      "relationship": "Context: near-certainty is not guaranteed settlement; no parameters copied or optimized against this study."
+    }
+  ],
+  "limitations": [
+    "Retrospectively collected market metadata is not a point-in-time universe.",
+    "Coarse sparse marks do not establish executable bid/ask, depth, capacity or fill probability.",
+    "Missing normal exit observations can be outcome-dependent; do not report complete-case mean alone.",
+    "Settlement accounting is unsupported for this bounded fixed-horizon study.",
+    "No parameters are fitted; split names organize calendar evidence and are not claims of independent validation."
+  ]
+}

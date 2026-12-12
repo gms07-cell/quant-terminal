@@ -1,0 +1,12 @@
+{
+  "status": "reviewed",
+  "reviewed_at": "2026-11-24T14:05:13.345313+00:00",
+  "reviewer": "Independent basket verification agent",
+  "sha256": {
+    "strategy.py": "d6821c09daa227b67a7e4523ed3bb30d29e1a5eb301fcb558f1936d01973773b",
+    "spec.json": "48e069a21140a3d4f9879a5aef3e87e884b15cdf897266d4c321f5d7fb18676e"
+  },
+  "independent_tests_passed": 54,
+  "review": "research/basket-2026-11-24/independent-review.md",
+  "scope": "Software correctness and captured provenance only. Contract/fee audits remain unverified; no executed arbitrage or profit claim."
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://gamma-api.polymarket.com/events/slug/highest-temperature-in-seoul-on-november-29-2026",
+  "method": "GET",
+  "read_only": true,
+  "requested_at": {
+    "utc": "2026-11-28T23:20:30.894232+00:00",
+    "wall_ns": 1795908030894242000,
+    "monotonic_ns": 2777293851389708
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "Cache-Control": "public, max-age=300",
+    "Date": "Sat, 28 Nov 2026 23:20:30 GMT"
+  },
+  "error": null,
+  "received_at": {
+    "utc": "2026-11-28T23:20:31.002562+00:00",
+    "wall_ns": 1795908031002580000,
+    "monotonic_ns": 2777293959728333
+  },
+  "body_sha256": "e2879b65e3d05b97c9b727f5eb9728b17180a1935a2a3843fbe66bc2adb4bb33",
+  "bytes": 90264
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "study_id": "polymarket-basket-screen-v1",
+  "frozen_at": "2026-11-24T13:49:23.117694+00:00",
+  "classification": "Prospective read-only finite-snapshot basket screen; hypothetical quote costs, not fills or realized returns",
+  "sizes": [
+    "1",
+    "10",
+    "100"
+  ],
+  "adverse_cost_per_acquired_share": [
+    "0",
+    "0.01",
+    "0.02"
+  ],
+  "annual_opportunity_cost_rates": [
+    "0",
+    "0.05",
+    "0.10"
+  ],
+  "illustrative_lockup_days": [
+    "1",
+    "7",
+    "30"
+  ],
+  "timing": {
+    "max_exchange_skew_seconds": 1,
+    "max_quote_age_seconds": 2,
+    "max_receive_age_seconds": 2,
+    "future_timestamp_tolerance_seconds": 0,
+    "persistence_seconds": [
+      1,
+      5
+    ],
+    "persistence_tolerance_seconds": 0.5,
+    "max_observation_gap_seconds": 2
+  },
+  "universe": {
+    "minimum_markets": 2,
+    "maximum_markets": 6,
+    "maximum_groups": 10,
+    "allow_augmented": false
+  },
+  "accounting": {
+    "position": "fully-funded alternative all-YES or all-NO basket",
+    "atomic_fills": false,
+    "nominal_collateral_payoff_per_winner": "1",
+    "max_cost_per_event": "100",
+    "cash_benchmark_return": "0",
+    "portfolio_metrics": false,
+    "convert_positions": false
+  },
+  "fees": {
+    "unknown_is_zero": false,
+    "supported_reviewed_models": [
+      "zero",
+      "per_share",
+      "notional_bps"
+    ],
+    "rounding": "ROUND_CEILING in declared collateral precision per acquired price level; model must be explicitly reviewed"
+  },
+  "admission": "Require all 2*n distinct outcome books, frozen metadata, no feed errors, finite valid clocks, positive sizes, valid ticks, noncrossed books and depth. Metadata must be revalidated at each sample. Rules, states, collateral, redemption and fee evidence are separate audited-edge gates.",
+  "payoffs": "Enumerate all binary winner states plus uniform and mixed void examples. The general payout is q*sum(YES payoffs) or q*(n-sum(YES payoffs)); complement assumption requires its own review. Unresolved cash and collateral impairment remain zero-bound stress cases.",
+  "persistence": "Read first same-group later observation at or after decision+horizon, within 0.5 seconds; reject/censor on intervening feed errors, gaps >2s, changed metadata or unavailable/depth-invalid later books. Later observations do not alter entry fields. Persistence means at observation instants only, never continuous duration or fills.",
+  "cost_reporting": "Measured audited fees, adverse share costs and capital opportunity costs remain distinct. Unknown fees are excluded from an explicitly labelled diagnostic subtotal only; audited net edge is withheld. Opportunity costs use illustrative 1/7/30 day lockups and 0/5/10 percent annual rates, not actual settlement. No annualized strategy return.",
+  "sources": [
+    {
+      "title": "Executable Arbitrage and Market Efficiency in Prediction Markets",
+      "url": "https://arxiv.org/html/2608.00666v1",
+      "coverage": "Selected methods and results; adapted prospective snapshot screen"
+    },
+    {
+      "title": "Combinatorial Arbitrage in Prediction Markets",
+      "url": "https://arxiv.org/html/2610.23517v4",
+      "coverage": "Selected payoff-state and depth methods; no paper result replicated"
+    },
+    {
+      "title": "Polymarket Negative Risk Markets",
+      "url": "https://docs.polymarket.com/concepts/negative-risk",
+      "coverage": "Conversion and augmented-market documentation"
+    }
+  ],
+  "limitations": [
+    "Snapshots do not prove atomic execution or continuous opportunity duration.",
+    "No real orders, wallets, conversion, redemption or portfolio return.",
+    "No outcome-group membership alone proves exhaustiveness or void-state equivalence.",
+    "Unknown current or historical costs block audited net-edge claims.",
+    "Alternative YES/NO scenarios cannot be summed because liquidity and capital overlap.",
+    "End dates are not redemption availability. All capital-cost estimates here are illustrative.",
+    "The source catalogue is bounded, not a point-in-time complete market universe."
+  ]
+}

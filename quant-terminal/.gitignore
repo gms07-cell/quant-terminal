@@ -1,0 +1,20 @@
+# Local observations, uploaded papers, runs and registered strategy versions.
+# A few reviewed study specifications and test inputs are tracked explicitly.
+/state/
+/cache/
+/output/
+/research/
+/archive/
+/strategies/v_*/
+/strategies/candidates/
+/.runtime/
+/.impeccable/
+
+# Downloads and optional native engine build products
+/integrations/Lean/
+/integrations/lean-source.tar.gz
+/integrations/dotnet-install.sh
+/integrations/build-info.json
+/integrations/verification.*
+/integrations/TerminalAlgorithm/bin/
+/integrations/TerminalAlgorithm/obj/

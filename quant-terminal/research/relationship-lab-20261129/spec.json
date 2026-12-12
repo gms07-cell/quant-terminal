@@ -1,0 +1,64 @@
+{
+  "dataset": {
+    "decoded_sha256": "2eed121c5fe6a694db2c46727ee4be425b70674adf66afed78e7bfcbbb1a3909",
+    "id": "macro-event-replay-v3",
+    "manifest_sha256": "1af00c1674297e765fd70a1a16d5511e952a16f14854241c65aa351784aa0aff"
+  },
+  "design": {
+    "assumed_min_order_notional": "1",
+    "assumed_min_order_shares": "5",
+    "assumed_tick_size": "0.001",
+    "capital_per_case": "1000",
+    "delays_seconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "extra_cost_per_share": [
+      "0",
+      "0.005"
+    ],
+    "families": [
+      "same_market_complete_set",
+      "exclusive_no_pair",
+      "exclusive_no_triple"
+    ],
+    "fee_rates": [
+      "0",
+      "0.01",
+      "0.07"
+    ],
+    "fee_rounding": "ceil_per_leg_0.00001",
+    "leg_orders": [
+      "token_ascending",
+      "token_descending"
+    ],
+    "leg_skews_ms": [
+      0,
+      1000
+    ],
+    "max_book_age_ms": 5000,
+    "placement_latency_ms": 250,
+    "price_limit_policy": "decision_depth_sweep_capped_at_visible",
+    "quantity": "10",
+    "submission_policy": "precommitted_all_legs"
+  },
+  "evidence": {
+    "actual_fills_verified": false,
+    "classification": "retrospective_development_previously_inspected",
+    "first_public_second_verified": false,
+    "historical_fees_verified": false,
+    "historical_order_constraints_verified": false,
+    "historical_rules_verified": false,
+    "robustness_claim_allowed": false
+  },
+  "frozen_at_utc": "2026-11-29T14:49:41.177201+00:00",
+  "paid_services": false,
+  "real_orders": 0,
+  "registry": {
+    "path": "research/relationship-lab-20261129/registry.json",
+    "sha256": "c886eb7476536d6b84010152fa80439769c0b41e9da2f5962d69cdb7cb8cb10c"
+  },
+  "schema": "prediction-lab/relationship-study-v1"
+}

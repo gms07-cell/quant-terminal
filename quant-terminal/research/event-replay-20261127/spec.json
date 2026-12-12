@@ -1,0 +1,112 @@
+{
+  "archive": {
+    "bundle_manifest_sha256": "7e4d6bdebe82b3ada3fba28e795f1aaf88621e417919f1ff56914d7f6f5abf69",
+    "bundle_path": "output/prediction-pendulum/bundles/macro-three-v1",
+    "reuse_classification": "retrospective_development_previously_inspected_roster",
+    "roster_path": "output/prediction-pendulum/runs/pendulum-20261127T174602-c280d73e/spec.json",
+    "roster_sha256": "9e5dfe3ec6d37fa0794996181a522f9774342b46dafa4316d5e76abff672359a",
+    "window_after_ms": 240000,
+    "window_before_ms": 60000
+  },
+  "book": {
+    "max_depth_age_ms": 5000,
+    "max_feed_age_ms": 5000,
+    "max_quote_age_ms": 5000
+  },
+  "frozen_at_utc": "2026-11-27T20:30:09.635826+00:00",
+  "milestone": {
+    "portfolio_profit_established": false,
+    "verified_independent_event_windows": 10
+  },
+  "news": {
+    "capital": "1000",
+    "delays_seconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "exit_after_entry_ms": 60000,
+    "extra_cost_per_share": [
+      "0",
+      "0.005"
+    ],
+    "fee_rates": [
+      "0",
+      "0.01",
+      "0.05",
+      "0.07"
+    ],
+    "first_public_policy": "verified_local_receipt_or_explicit_historical_declared_time_sensitivity",
+    "max_book_age_ms": 5000,
+    "placement_latency_ms": 1000,
+    "quantity": "10"
+  },
+  "paid_services": false,
+  "passive_baseline": {
+    "cancel_latency_ms": 1000,
+    "cancel_send_offset_ms": -5000,
+    "capital_per_market": "1000",
+    "entry_offset_ms": -60000,
+    "extra_cost_per_share": [
+      "0",
+      "0.005"
+    ],
+    "fee_rates": [
+      "0",
+      "0.01",
+      "0.05",
+      "0.07"
+    ],
+    "hedge_latencies_seconds": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "hold_end_offset_ms": 60000,
+    "markout_horizons_seconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "max_book_age_ms": 5000,
+    "max_book_skew_ms": 2000,
+    "placement_latency_ms": 1000,
+    "policies": [
+      "hold",
+      "cancel_before"
+    ],
+    "queue_modes": [
+      "displayed_ahead",
+      "zero_ahead"
+    ],
+    "quote_metadata_policy": "conditional_when_unverified",
+    "quote_size": "10",
+    "trade_side_modes": [
+      "verified_only",
+      "assume_raw_side_is_aggressor",
+      "assume_raw_side_is_maker"
+    ]
+  },
+  "real_orders": 0,
+  "reward": {
+    "cancel_latency_ms": 1000,
+    "cancel_send_offset_ms": -5000,
+    "capital": "1000",
+    "end_offset_ms": 120000,
+    "entry_offset_ms": -60000,
+    "placement_latency_ms": 1000,
+    "policies": [
+      "hold",
+      "withdraw_resume"
+    ],
+    "quote_fraction": "0.50",
+    "require_point_in_time_settings": true,
+    "resume_offset_ms": 30000,
+    "rewards_credit": "0",
+    "settings_max_age_ms": 60000
+  },
+  "schema": "prediction-lab/event-study-v1"
+}

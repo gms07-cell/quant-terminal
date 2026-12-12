@@ -1,0 +1,56 @@
+{
+  "name": "A_fixed_hedge_v1",
+  "data_start": "2011-01-01",
+  "development_end_exclusive": "2024-01-01",
+  "holdout_start": "2024-01-01",
+  "holdout_end_exclusive": "2026-01-01",
+  "validation_year": 2014,
+  "test_years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+  "train_years": 3,
+  "initial_equity": 100000.0,
+  "screen": {
+    "family_alpha": 0.05,
+    "multiplicity": "holm",
+    "min_train_sessions": 700,
+    "min_median_dollar_volume": 1000000.0,
+    "beta_min": 0.5,
+    "beta_max": 2.0,
+    "half_life_min": 2.0,
+    "half_life_max": 60.0,
+    "max_pairs": 4,
+    "adf_maxlag": 10
+  },
+  "signal": {
+    "lookback": 60,
+    "entry_z": 2.0,
+    "exit_z": 0.5,
+    "stop_z": 4.0,
+    "max_holding_sessions": 20,
+    "cooldown_sessions": 5
+  },
+  "risk": {
+    "pair_vol_target": 0.01,
+    "pair_gross_cap": 0.25,
+    "asset_abs_cap": 0.15,
+    "portfolio_gross_cap": 1.0,
+    "adv_participation_cap": 0.01
+  },
+  "costs": {
+    "commission_bps": 0.5,
+    "slippage_bps": 1.5,
+    "borrow_annual": 0.01,
+    "cash_credit_annual": 0.0,
+    "debit_annual": 0.05
+  },
+  "uncertainty": {
+    "block_sessions": 20,
+    "replications": 2000,
+    "seed": 1729
+  },
+  "sensitivity": {
+    "one_way_total_cost_bps": [1.0, 2.0, 5.0, 10.0],
+    "borrow_annual": [0.0, 0.01, 0.03],
+    "lookback": [40, 60, 90],
+    "entry_z": [1.5, 2.0, 2.5]
+  }
+}

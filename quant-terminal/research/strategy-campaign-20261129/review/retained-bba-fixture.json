@@ -1,0 +1,649 @@
+{
+  "provenance": "Original public native WS frame, sealed seoul-informative-window-v2 tape sequence294",
+  "row": {
+    "recorded_at": {
+      "monotonic_ns": 2778162981544750,
+      "wall_ns": 1795908900023803000
+    },
+    "sequence": 294,
+    "stream": "ws_frames",
+    "value": {
+      "body_sha256": "8914853c8d8a8ce047a2467379638edf2323d885bfc9e743327767927db0761b",
+      "bytes": 287,
+      "connection_id": "connection-1",
+      "frame_sequence": 26,
+      "id": "connection-1:26:8914853c8d8a8ce047a2467379638edf2323d885bfc9e743327767927db0761b",
+      "network_received_at": {
+        "monotonic_ns": 2778162981467625,
+        "utc": "2026-11-28T23:35:00.023685+00:00",
+        "wall_ns": 1795908900023685000
+      },
+      "raw_text": "{\"market\":\"0xaf45298c76c01b7386a59b1ac07bc065b50d357f93b9b5fde4c1ae13ee92d4b1\", \"asset_id\":\"24965767567596079029691346515244019706958097518507890597072319340620903503006\", \"best_bid\":\"0.001\", \"best_ask\":\"0.012\", \"spread\":\"0.011\", \"timestamp\":\"1795908900024\", \"event_type\":\"best_bid_ask\"}",
+      "read_only": true,
+      "subscription_started_ms": 1795908843848
+    }
+  },
+  "selection": {
+    "comparison_is_not_independent_origin": true,
+    "id": "source-race-rksi-2026-11-29",
+    "kind": "receipt_triggered_official_observation",
+    "markets": [
+      {
+        "bracket_lower": 3,
+        "bracket_upper": 3,
+        "city_date": "2026-11-29",
+        "condition_id": "0xa656712e17dcaf2f73463b7c9edc6288620b14a20a162140043719507e19f526",
+        "fee_model": {
+          "exponent": 1,
+          "rate": 0.01,
+          "rebateRate": 0.25,
+          "takerOnly": true
+        },
+        "gamma_market_id": "7387214",
+        "id": "0xa656712e17dcaf2f73463b7c9edc6288620b14a20a162140043719507e19f526",
+        "metadata_observed_ms": 1795908031002,
+        "metadata_source_sha256": "e2879b65e3d05b97c9b727f5eb9728b17180a1935a2a3843fbe66bc2adb4bb33",
+        "min_order_size": 5,
+        "min_order_size_unit": "USDC",
+        "outcome_labels": {
+          "NO": "No",
+          "YES": "Yes"
+        },
+        "question": "Will the highest temperature in Seoul (Incheon) be 3\u00b0C on November 29?",
+        "rules": "This market will resolve to the temperature range that contains the highest temperature reported at Incheon Intl Airport (RKSI) on 29 Nov '26.\n\nThe qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Incheon Intl Airport (RKSI) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal hour and one that carries no METAR or SPECI label.\n\nFor How to Read the METAR Report, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/market_products/Weather/How+to+Read+the+METAR+Report.pdf\n\nThe hourly temperature remark is the group beginning with the letter T followed by exactly eight digits. After the T, one digit for sign (0 positive, 1 negative) and three for tenths of a degree Celsius give the temperature; the following four are the dew point and are not used. T01390133 is 13.9\u00b0C; T10171022 is \u22121.7\u00b0C.\n\nIf a routine observation does not carry the hourly temperature remark, the temperature group in the body of that observation governs for that observation, in whole degrees Celsius as reported. It appears as temperature and dew point separated by a slash, with M marking a negative value: 18/12 is 18\u00b0C; M11/M17 is \u221211\u00b0C. An observation that reports no temperature in either place is disregarded.\n\nEach market in this event states its range in whole degrees Celsius. The qualifying value is rounded to the nearest whole degree, with a value ending in exactly half rounded up to the next higher whole degree, and that whole Celsius value determines which range contains it. For example, 13.9\u00b0C counts as 14\u00b0C; 17.4\u00b0C counts as 17\u00b0C; 16.5\u00b0C counts as 17\u00b0C; \u22121.7\u00b0C counts as \u22122\u00b0C; \u22128.5\u00b0C counts as \u22128\u00b0C.\n\nAn observation counts if its time stamp, converted to the station's local time (including any daylight-saving shift in effect), falls on the observation date.\n\nThis market will resolve at the issuance of the first METAR observation for the station on the day following the observation date or by 11:59 PM ET on the day following the observation date, whichever comes first. Resolution is determined from the observations the resolution source shows for the observation date.\n\nIn the event that the Aviation Weather Center has published no routine observation reporting a temperature for the observation date by 11:59 PM ET on the day following the observation date, the Weather Underground Daily Observations table will be used as the resolution source. In the event that neither source has published data sufficient to determine a temperature for the observation date by 11:59 PM ET on the day following the observation date, this market will resolve to the lowest bracket.\n\nThe report the resolution source shows for a given observation time is the one that counts, whether or not it is marked as a correction (COR). Changes to observations within this market's timeframe will be considered until the first datapoint for the following date has been published, after which any alterations will not be considered. Where the first routine observation for the following date is published before that deadline, resolution is determined from a read taken after it. Where it is not, resolution is determined from a read taken at that deadline.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be the routine observations for Incheon Intl Airport (RKSI) published here:\nhttps://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&date=2026-11-29T18:00:00Z&hours=30",
+        "rules_sha256": "34e98270ff9c8d675a1596d3f88729c734cac7a7b51ccb60b57fae810843fb2b",
+        "slug": "highest-temperature-in-seoul-on-november-29-2026-3c",
+        "station": "RKSI",
+        "temperature_unit": "C",
+        "tick_size": 0.001,
+        "tokens": {
+          "NO": "97492829104735150676668241453755698311770019635924229601873256707848180658701",
+          "YES": "34745281476186589138577913232976889921599976034444293703202073094316745445732"
+        },
+        "version": "v1"
+      },
+      {
+        "bracket_lower": 4,
+        "bracket_upper": 4,
+        "city_date": "2026-11-29",
+        "condition_id": "0x3259464828ccbc9e43c474f099b74e7cd76c7947f85a8cb48c6f46b74ed3e624",
+        "fee_model": {
+          "exponent": 1,
+          "rate": 0.01,
+          "rebateRate": 0.25,
+          "takerOnly": true
+        },
+        "gamma_market_id": "7387215",
+        "id": "0x3259464828ccbc9e43c474f099b74e7cd76c7947f85a8cb48c6f46b74ed3e624",
+        "metadata_observed_ms": 1795908031002,
+        "metadata_source_sha256": "e2879b65e3d05b97c9b727f5eb9728b17180a1935a2a3843fbe66bc2adb4bb33",
+        "min_order_size": 5,
+        "min_order_size_unit": "USDC",
+        "outcome_labels": {
+          "NO": "No",
+          "YES": "Yes"
+        },
+        "question": "Will the highest temperature in Seoul (Incheon) be 4\u00b0C on November 29?",
+        "rules": "This market will resolve to the temperature range that contains the highest temperature reported at Incheon Intl Airport (RKSI) on 29 Nov '26.\n\nThe qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Incheon Intl Airport (RKSI) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal hour and one that carries no METAR or SPECI label.\n\nFor How to Read the METAR Report, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/market_products/Weather/How+to+Read+the+METAR+Report.pdf\n\nThe hourly temperature remark is the group beginning with the letter T followed by exactly eight digits. After the T, one digit for sign (0 positive, 1 negative) and three for tenths of a degree Celsius give the temperature; the following four are the dew point and are not used. T01390133 is 13.9\u00b0C; T10171022 is \u22121.7\u00b0C.\n\nIf a routine observation does not carry the hourly temperature remark, the temperature group in the body of that observation governs for that observation, in whole degrees Celsius as reported. It appears as temperature and dew point separated by a slash, with M marking a negative value: 18/12 is 18\u00b0C; M11/M17 is \u221211\u00b0C. An observation that reports no temperature in either place is disregarded.\n\nEach market in this event states its range in whole degrees Celsius. The qualifying value is rounded to the nearest whole degree, with a value ending in exactly half rounded up to the next higher whole degree, and that whole Celsius value determines which range contains it. For example, 13.9\u00b0C counts as 14\u00b0C; 17.4\u00b0C counts as 17\u00b0C; 16.5\u00b0C counts as 17\u00b0C; \u22121.7\u00b0C counts as \u22122\u00b0C; \u22128.5\u00b0C counts as \u22128\u00b0C.\n\nAn observation counts if its time stamp, converted to the station's local time (including any daylight-saving shift in effect), falls on the observation date.\n\nThis market will resolve at the issuance of the first METAR observation for the station on the day following the observation date or by 11:59 PM ET on the day following the observation date, whichever comes first. Resolution is determined from the observations the resolution source shows for the observation date.\n\nIn the event that the Aviation Weather Center has published no routine observation reporting a temperature for the observation date by 11:59 PM ET on the day following the observation date, the Weather Underground Daily Observations table will be used as the resolution source. In the event that neither source has published data sufficient to determine a temperature for the observation date by 11:59 PM ET on the day following the observation date, this market will resolve to the lowest bracket.\n\nThe report the resolution source shows for a given observation time is the one that counts, whether or not it is marked as a correction (COR). Changes to observations within this market's timeframe will be considered until the first datapoint for the following date has been published, after which any alterations will not be considered. Where the first routine observation for the following date is published before that deadline, resolution is determined from a read taken after it. Where it is not, resolution is determined from a read taken at that deadline.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be the routine observations for Incheon Intl Airport (RKSI) published here:\nhttps://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&date=2026-11-29T18:00:00Z&hours=30",
+        "rules_sha256": "34e98270ff9c8d675a1596d3f88729c734cac7a7b51ccb60b57fae810843fb2b",
+        "slug": "highest-temperature-in-seoul-on-november-29-2026-4c",
+        "station": "RKSI",
+        "temperature_unit": "C",
+        "tick_size": 0.001,
+        "tokens": {
+          "NO": "37979506525579039065574844914370067124752426102185846654135757917012677761073",
+          "YES": "46756092106170019337472646793299298802148286000565418186898813440927415964586"
+        },
+        "version": "v1"
+      },
+      {
+        "bracket_lower": 5,
+        "bracket_upper": 5,
+        "city_date": "2026-11-29",
+        "condition_id": "0xaf45298c76c01b7386a59b1ac07bc065b50d357f93b9b5fde4c1ae13ee92d4b1",
+        "fee_model": {
+          "exponent": 1,
+          "rate": 0.01,
+          "rebateRate": 0.25,
+          "takerOnly": true
+        },
+        "gamma_market_id": "7387216",
+        "id": "0xaf45298c76c01b7386a59b1ac07bc065b50d357f93b9b5fde4c1ae13ee92d4b1",
+        "metadata_observed_ms": 1795908031002,
+        "metadata_source_sha256": "e2879b65e3d05b97c9b727f5eb9728b17180a1935a2a3843fbe66bc2adb4bb33",
+        "min_order_size": 5,
+        "min_order_size_unit": "USDC",
+        "outcome_labels": {
+          "NO": "No",
+          "YES": "Yes"
+        },
+        "question": "Will the highest temperature in Seoul (Incheon) be 5\u00b0C on November 29?",
+        "rules": "This market will resolve to the temperature range that contains the highest temperature reported at Incheon Intl Airport (RKSI) on 29 Nov '26.\n\nThe qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Incheon Intl Airport (RKSI) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal hour and one that carries no METAR or SPECI label.\n\nFor How to Read the METAR Report, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/market_products/Weather/How+to+Read+the+METAR+Report.pdf\n\nThe hourly temperature remark is the group beginning with the letter T followed by exactly eight digits. After the T, one digit for sign (0 positive, 1 negative) and three for tenths of a degree Celsius give the temperature; the following four are the dew point and are not used. T01390133 is 13.9\u00b0C; T10171022 is \u22121.7\u00b0C.\n\nIf a routine observation does not carry the hourly temperature remark, the temperature group in the body of that observation governs for that observation, in whole degrees Celsius as reported. It appears as temperature and dew point separated by a slash, with M marking a negative value: 18/12 is 18\u00b0C; M11/M17 is \u221211\u00b0C. An observation that reports no temperature in either place is disregarded.\n\nEach market in this event states its range in whole degrees Celsius. The qualifying value is rounded to the nearest whole degree, with a value ending in exactly half rounded up to the next higher whole degree, and that whole Celsius value determines which range contains it. For example, 13.9\u00b0C counts as 14\u00b0C; 17.4\u00b0C counts as 17\u00b0C; 16.5\u00b0C counts as 17\u00b0C; \u22121.7\u00b0C counts as \u22122\u00b0C; \u22128.5\u00b0C counts as \u22128\u00b0C.\n\nAn observation counts if its time stamp, converted to the station's local time (including any daylight-saving shift in effect), falls on the observation date.\n\nThis market will resolve at the issuance of the first METAR observation for the station on the day following the observation date or by 11:59 PM ET on the day following the observation date, whichever comes first. Resolution is determined from the observations the resolution source shows for the observation date.\n\nIn the event that the Aviation Weather Center has published no routine observation reporting a temperature for the observation date by 11:59 PM ET on the day following the observation date, the Weather Underground Daily Observations table will be used as the resolution source. In the event that neither source has published data sufficient to determine a temperature for the observation date by 11:59 PM ET on the day following the observation date, this market will resolve to the lowest bracket.\n\nThe report the resolution source shows for a given observation time is the one that counts, whether or not it is marked as a correction (COR). Changes to observations within this market's timeframe will be considered until the first datapoint for the following date has been published, after which any alterations will not be considered. Where the first routine observation for the following date is published before that deadline, resolution is determined from a read taken after it. Where it is not, resolution is determined from a read taken at that deadline.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be the routine observations for Incheon Intl Airport (RKSI) published here:\nhttps://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&date=2026-11-29T18:00:00Z&hours=30",
+        "rules_sha256": "34e98270ff9c8d675a1596d3f88729c734cac7a7b51ccb60b57fae810843fb2b",
+        "slug": "highest-temperature-in-seoul-on-november-29-2026-5c",
+        "station": "RKSI",
+        "temperature_unit": "C",
+        "tick_size": 0.001,
+        "tokens": {
+          "NO": "12824859650123695897148994977657486942855192337462312694030713242826335289436",
+          "YES": "24965767567596079029691346515244019706958097518507890597072319340620903503006"
+        },
+        "version": "v1"
+      }
+    ],
+    "no_real_trades": true,
+    "provisional_source": true,
+    "requires_new_collector_baseline": true,
+    "selection_rule": "Observed baseline-high bracket and next two higher still-feasible brackets; no price/outcome selection.",
+    "source_baseline_for_selection_only": {
+      "baseline_only": true,
+      "city_date": "2026-11-29",
+      "full_day_coverage_verified": false,
+      "known_max": 3,
+      "no_global_publication_claim": true,
+      "observed_routine_count": 17,
+      "raw_source_sha256": "01d394a4c4a7187b03ec319b17818a032b3259e6f5b0469d14ad4d04bb2ad868",
+      "received_monotonic_ns": 2777293611815708,
+      "received_ms": 1795908030654,
+      "rejected_reports": [
+        {
+          "raw_text": "METAR RKSI 281430Z 32019KT 9999 SCT045 03/M05 Q1023 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281400Z 32020KT 9999 BKN045 04/M04 Q1022 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281330Z 33018KT 9999 BKN045 04/M04 Q1022 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281300Z 32018KT 9999 BKN040 05/M04 Q1022 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281230Z 32022KT 9999 BKN040 05/M05 Q1021 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281200Z 32019KT 9999 BKN040 04/M03 Q1021 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281130Z 30020KT 9999 SCT035 05/M03 Q1021 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281100Z 31020G31KT 9999 SCT035 05/M03 Q1020 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281030Z 31021KT 9999 FEW035 05/M03 Q1020 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 281000Z 31019KT 9999 FEW035 05/M03 Q1019 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280930Z 31020KT 9999 FEW035 05/M02 Q1018 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280900Z 31019KT 9999 FEW035 05/M03 Q1018 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280830Z 31018KT 9999 FEW040 05/M03 Q1017 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280800Z 31018KT 9999 FEW040 06/M02 Q1017 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280730Z 31016KT 9999 FEW045 06/M03 Q1016 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280700Z 31016KT 9999 FEW045 07/M04 Q1016 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280630Z 30016G32KT 9999 FEW045 07/M03 Q1015 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280600Z 31017KT CAVOK 08/M03 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280530Z 31018KT 9999 FEW040 08/M04 Q1015 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280500Z 31019KT 9999 SCT045 08/M01 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280430Z 31016G28KT 9999 FEW045 09/M03 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280400Z 30017G29KT 9999 FEW040 SCT070 09/M02 Q1015 WS R16L R34R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280330Z 31017KT 9999 FEW035 SCT070 08/M01 Q1015 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280300Z 31017KT 9999 FEW035 BKN070 09/M00 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280230Z 31018G28KT CAVOK 09/M00 Q1015 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280200Z 31017KT CAVOK 09/00 Q1015 WS R16L R34R R16R R34L NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280130Z 32017KT CAVOK 09/02 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280100Z 31015KT CAVOK 08/01 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280030Z 30013KT CAVOK 09/02 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 280000Z 32009KT CAVOK 09/01 Q1015 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272330Z 32007KT CAVOK 08/01 Q1014 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272300Z 32006KT CAVOK 07/M00 Q1014 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272230Z 32006KT CAVOK 06/M01 Q1014 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272200Z 32006KT CAVOK 07/00 Q1014 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272130Z 33008KT CAVOK 08/01 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272100Z 32008KT CAVOK 08/01 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272030Z 33008KT CAVOK 08/02 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 272000Z 32010KT CAVOK 08/02 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 271930Z 31011KT CAVOK 09/02 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 271900Z 29009KT CAVOK 09/02 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 271830Z 30008KT CAVOK 09/03 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 271800Z 28010KT CAVOK 09/03 Q1013 NOSIG",
+          "reason": "outside station local day"
+        },
+        {
+          "raw_text": "METAR RKSI 271730Z 28010KT CAVOK 09/03 Q1014 NOSIG",
+          "reason": "outside station local day"
+        }
+      ],
+      "reports": {
+        "RKSI:1795878000000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795878000000",
+          "observed_ms": 1795878000000,
+          "provider_receipt_ms": 1795878277913,
+          "raw_text": "METAR RKSI 281500Z 32017KT 9999 FEW045 03/M05 Q1024 NOSIG",
+          "report_sha256": "5ca9c672aeed5cafee0391625916f1a7eda098145ef0b6f47c8266cac416358f",
+          "rounded_temperature": 3,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "3",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795879800000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795879800000",
+          "observed_ms": 1795879800000,
+          "provider_receipt_ms": 1795880068481,
+          "raw_text": "METAR RKSI 281530Z 32014KT 9999 FEW045 02/M05 Q1024 NOSIG",
+          "report_sha256": "7a2b3f025d4ab3f2daf7978057405bb355d74246db4659d67e1b80f27e583e45",
+          "rounded_temperature": 2,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "2",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795881600000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795881600000",
+          "observed_ms": 1795881600000,
+          "provider_receipt_ms": 1795881861411,
+          "raw_text": "METAR RKSI 281600Z 32017KT 9999 FEW045 02/M05 Q1024 NOSIG",
+          "report_sha256": "7b7d7b7ad3d6c1b0c251cb0b87d79cc54ef885ef96116d52af8641888ef75124",
+          "rounded_temperature": 2,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "2",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795883400000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795883400000",
+          "observed_ms": 1795883400000,
+          "provider_receipt_ms": 1795883678908,
+          "raw_text": "METAR RKSI 281630Z 31011KT 9999 FEW040 02/M05 Q1025 NOSIG",
+          "report_sha256": "9250ac658e5ed4c4e1abf924a51be119f41d90ad7dde698f5611d2eb39162255",
+          "rounded_temperature": 2,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "2",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795885200000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795885200000",
+          "observed_ms": 1795885200000,
+          "provider_receipt_ms": 1795885499416,
+          "raw_text": "METAR RKSI 281700Z 32016KT 290V350 9999 FEW040 02/M06 Q1025 NOSIG",
+          "report_sha256": "7f9d24d098acb497dd9e3d6705fbc41fa81261dbea786c62fedcb61d8cb274df",
+          "rounded_temperature": 2,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "2",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795887000000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795887000000",
+          "observed_ms": 1795887000000,
+          "provider_receipt_ms": 1795887272225,
+          "raw_text": "METAR RKSI 281730Z 31012KT CAVOK 01/M06 Q1026 NOSIG",
+          "report_sha256": "acfe9290a0260f8788325a29e59793a9120968927da73f6b807ca4f3bf77723c",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795888800000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795888800000",
+          "observed_ms": 1795888800000,
+          "provider_receipt_ms": 1795889078328,
+          "raw_text": "METAR RKSI 281800Z 33013KT 300V360 CAVOK 01/M05 Q1026 NOSIG",
+          "report_sha256": "6f7e63291a113b5bf5068b8290f5450db302343e63ff7296f837e7e6bcb4a915",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795890600000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795890600000",
+          "observed_ms": 1795890600000,
+          "provider_receipt_ms": 1795890875834,
+          "raw_text": "METAR RKSI 281830Z 33008KT CAVOK 01/M06 Q1026 NOSIG",
+          "report_sha256": "83a6ffd742b79361f840794b05a75bccc535d508697c9944dfba26c48ffb4ecc",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795892400000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795892400000",
+          "observed_ms": 1795892400000,
+          "provider_receipt_ms": 1795892670490,
+          "raw_text": "METAR RKSI 281900Z 32008KT CAVOK 00/M06 Q1026 NOSIG",
+          "report_sha256": "67ba14e74480609a7d84bc38b9a10b0f1fc62712d5d86e9c6c813472c9dcd1b7",
+          "rounded_temperature": 0,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "0",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795894200000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795894200000",
+          "observed_ms": 1795894200000,
+          "provider_receipt_ms": 1795894471337,
+          "raw_text": "METAR RKSI 281930Z 33010KT CAVOK 01/M06 Q1027 NOSIG",
+          "report_sha256": "b991b24eda7923f887a49481020067f1cd66896546d16d4e7234db9d4aa56bd1",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795896000000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795896000000",
+          "observed_ms": 1795896000000,
+          "provider_receipt_ms": 1795896270049,
+          "raw_text": "METAR RKSI 282000Z 33013KT CAVOK 01/M08 Q1027 NOSIG",
+          "report_sha256": "b2a58074e3ec75deac16ed05adc58c3066426d620068e9bc1c94dc9ffb8c9152",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795897800000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795897800000",
+          "observed_ms": 1795897800000,
+          "provider_receipt_ms": 1795898069541,
+          "raw_text": "METAR RKSI 282030Z 34011KT CAVOK 01/M08 Q1027 NOSIG",
+          "report_sha256": "234095e8e9e865b451d689ed5ca9a12a3f7a623c667dcbb2bd7e326356e125d8",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795899600000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795899600000",
+          "observed_ms": 1795899600000,
+          "provider_receipt_ms": 1795899865345,
+          "raw_text": "METAR RKSI 282100Z 34010KT CAVOK 01/M08 Q1028 NOSIG",
+          "report_sha256": "2b5958df1c7033402bbf56c38c081d7dc850d8cbdf20f8eea3ad9abfc84f6f73",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795901400000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795901400000",
+          "observed_ms": 1795901400000,
+          "provider_receipt_ms": 1795901673262,
+          "raw_text": "METAR RKSI 282130Z 33010KT CAVOK 01/M09 Q1028 NOSIG",
+          "report_sha256": "e4dd696ccdaaee179c98fd8f3a518e04120354505595575a31426360791cdb0a",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795903200000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795903200000",
+          "observed_ms": 1795903200000,
+          "provider_receipt_ms": 1795903482012,
+          "raw_text": "METAR RKSI 282200Z 33004KT CAVOK 01/M08 Q1028 NOSIG",
+          "report_sha256": "36ee57139f113db01218d76152bfc12e1f08c3983d1af8e48a1428ffa1285082",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795905000000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795905000000",
+          "observed_ms": 1795905000000,
+          "provider_receipt_ms": 1795905274830,
+          "raw_text": "METAR RKSI 282230Z 03002KT CAVOK 00/M08 Q1029 NOSIG",
+          "report_sha256": "11a8bc170591bd70780dcdbc4593d300c950b261689d2f312474abb62445ade9",
+          "rounded_temperature": 0,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "0",
+          "temperature_unit": "C"
+        },
+        "RKSI:1795906800000": {
+          "is_correction": false,
+          "observation_id": "RKSI:1795906800000",
+          "observed_ms": 1795906800000,
+          "provider_receipt_ms": 1795907071728,
+          "raw_text": "METAR RKSI 282300Z 30003KT 250V340 CAVOK 01/M07 Q1029 NOSIG",
+          "report_sha256": "04b79528c715f3a4592542039656923c665ad10a400bb1688ec957dc298777ff",
+          "rounded_temperature": 1,
+          "temperature_basis": "whole_C_body_fallback",
+          "temperature_c": "1",
+          "temperature_unit": "C"
+        }
+      },
+      "request_started_ms": 1795908030611,
+      "schema": "awc-source-state-v1",
+      "source_sha256": "be0a4997e77d5e0660f2c5eed03a9eb69e630c78dda46ab8fbbd29660ee17546",
+      "station": "RKSI",
+      "valid": true,
+      "version_hashes": {
+        "RKSI:1795878000000": [
+          "5ca9c672aeed5cafee0391625916f1a7eda098145ef0b6f47c8266cac416358f"
+        ],
+        "RKSI:1795879800000": [
+          "7a2b3f025d4ab3f2daf7978057405bb355d74246db4659d67e1b80f27e583e45"
+        ],
+        "RKSI:1795881600000": [
+          "7b7d7b7ad3d6c1b0c251cb0b87d79cc54ef885ef96116d52af8641888ef75124"
+        ],
+        "RKSI:1795883400000": [
+          "9250ac658e5ed4c4e1abf924a51be119f41d90ad7dde698f5611d2eb39162255"
+        ],
+        "RKSI:1795885200000": [
+          "7f9d24d098acb497dd9e3d6705fbc41fa81261dbea786c62fedcb61d8cb274df"
+        ],
+        "RKSI:1795887000000": [
+          "acfe9290a0260f8788325a29e59793a9120968927da73f6b807ca4f3bf77723c"
+        ],
+        "RKSI:1795888800000": [
+          "6f7e63291a113b5bf5068b8290f5450db302343e63ff7296f837e7e6bcb4a915"
+        ],
+        "RKSI:1795890600000": [
+          "83a6ffd742b79361f840794b05a75bccc535d508697c9944dfba26c48ffb4ecc"
+        ],
+        "RKSI:1795892400000": [
+          "67ba14e74480609a7d84bc38b9a10b0f1fc62712d5d86e9c6c813472c9dcd1b7"
+        ],
+        "RKSI:1795894200000": [
+          "b991b24eda7923f887a49481020067f1cd66896546d16d4e7234db9d4aa56bd1"
+        ],
+        "RKSI:1795896000000": [
+          "b2a58074e3ec75deac16ed05adc58c3066426d620068e9bc1c94dc9ffb8c9152"
+        ],
+        "RKSI:1795897800000": [
+          "234095e8e9e865b451d689ed5ca9a12a3f7a623c667dcbb2bd7e326356e125d8"
+        ],
+        "RKSI:1795899600000": [
+          "2b5958df1c7033402bbf56c38c081d7dc850d8cbdf20f8eea3ad9abfc84f6f73"
+        ],
+        "RKSI:1795901400000": [
+          "e4dd696ccdaaee179c98fd8f3a518e04120354505595575a31426360791cdb0a"
+        ],
+        "RKSI:1795903200000": [
+          "36ee57139f113db01218d76152bfc12e1f08c3983d1af8e48a1428ffa1285082"
+        ],
+        "RKSI:1795905000000": [
+          "11a8bc170591bd70780dcdbc4593d300c950b261689d2f312474abb62445ade9"
+        ],
+        "RKSI:1795906800000": [
+          "04b79528c715f3a4592542039656923c665ad10a400bb1688ec957dc298777ff"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "brackets": [
+          {
+            "lower": 3,
+            "market_id": "0xa656712e17dcaf2f73463b7c9edc6288620b14a20a162140043719507e19f526",
+            "upper": 3
+          },
+          {
+            "lower": 4,
+            "market_id": "0x3259464828ccbc9e43c474f099b74e7cd76c7947f85a8cb48c6f46b74ed3e624",
+            "upper": 4
+          },
+          {
+            "lower": 5,
+            "market_id": "0xaf45298c76c01b7386a59b1ac07bc065b50d357f93b9b5fde4c1ae13ee92d4b1",
+            "upper": 5
+          }
+        ],
+        "city_date": "2026-11-29",
+        "comparison_feeds": [
+          {
+            "id": "awc_json",
+            "kind": "awc_json",
+            "poll_interval_seconds": 5,
+            "read_only": true,
+            "settlement_source": true,
+            "url": "https://aviationweather.gov/api/data/metar?ids=RKSI&format=json&hours=30"
+          },
+          {
+            "id": "awc_raw",
+            "kind": "awc_raw",
+            "poll_interval_seconds": 5,
+            "read_only": true,
+            "settlement_source": true,
+            "url": "https://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&hours=30"
+          },
+          {
+            "id": "noaa_tgftp",
+            "kind": "noaa_tgftp",
+            "poll_interval_seconds": 60,
+            "read_only": true,
+            "settlement_source": false,
+            "url": "https://tgftp.nws.noaa.gov/data/observations/metar/stations/RKSI.TXT"
+          }
+        ],
+        "id": "awc-rksi-2026-11-29",
+        "kind": "awc_metar_observation",
+        "market_ids": [
+          "0xa656712e17dcaf2f73463b7c9edc6288620b14a20a162140043719507e19f526",
+          "0x3259464828ccbc9e43c474f099b74e7cd76c7947f85a8cb48c6f46b74ed3e624",
+          "0xaf45298c76c01b7386a59b1ac07bc065b50d357f93b9b5fde4c1ae13ee92d4b1"
+        ],
+        "poll_interval_seconds": 5,
+        "raw_url": "https://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&hours=30",
+        "station": "RKSI",
+        "url": "https://aviationweather.gov/api/data/metar?ids=RKSI&format=json&hours=30"
+      }
+    ],
+    "trigger_policy": "new_primary_bracket_exclusion_only"
+  },
+  "tape_manifest_sha256": "24e03466f2d05063a0307421e8b9bb7d2242adb43420381a9588b32114d54f2d"
+}

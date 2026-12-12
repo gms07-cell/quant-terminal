@@ -1,0 +1,149 @@
+{
+  "reviewed_at": "2026-11-23",
+  "scope": "Free primary literature for a bounded, retrospective 2026 Polymarket price-history study. Paper results are not dashboard results.",
+  "search_policy": "Search newest November 2026 first, then October and other 2026 work; keep relevant 2025 foundations as screened leads. Prefer primary author, institutional, arXiv and journal pages. Do not pay for access.",
+  "sources": [
+    {
+      "id": "adrian_camerer_2026_excess_volatility",
+      "title": "Excess Volatility in Prediction Markets: Evidence from Polymarket and Kalshi",
+      "authors": ["Jeffrey Adrian", "Conor Camerer", "Colin F. Camerer"],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7705802",
+      "written_date": "2026-11-14",
+      "posted_date": "2026-11-19",
+      "version_date": "2026-11-19",
+      "publication_status": "SSRN working paper; no journal publication verified",
+      "coverage": "Primary SSRN abstract and metadata returned by web search. Direct page fetch returned HTTP403; full text NOT reviewed.",
+      "section": "Abstract only",
+      "observations": ["Reports price movement exceeding uncertainty reduction, with stronger excess at short sampling intervals and longer contract lifetimes."],
+      "limitations": ["Excess volatility alone does not establish a profitable reversal rule. Full methodology, corrections and trading implications remain unverified."],
+      "applicability": "Motivates an exploratory reversal hypothesis alongside a momentum comparator; supplies no verified 24-hour/5-cent parameter rule.",
+      "local_artifacts": [],
+      "access_error": "HTTP403; retained in download-manifest.json"
+    },
+    {
+      "id": "saguillo_giacomelli_kiffer_2026_signals",
+      "title": "Actionable Signals in Prediction Markets: Evaluating Public and Private Information through Systematic Trading",
+      "authors": ["Oriol Saguillo", "Fabio Giacomelli", "Lucianna Kiffer"],
+      "url": "https://dspace.networks.imdea.org/handle/20.500.12761/2105",
+      "pdf_url": "https://dspace.networks.imdea.org/bitstream/20.500.12761/2105/4/paper.pdf",
+      "available_date": "2026-10-02",
+      "publication_date": "2026-11",
+      "conference_dates": ["2026-11-14", "2026-11-17"],
+      "publication_status": "ICAIF 2026; institutional record says refereed, in press; accepted-paper listing verified",
+      "coverage": "Full PDF available; methods and relevant results reviewed; PDF pages3 and6 visually inspected.",
+      "section": "Section3.1 PDFp3; Sections5.1 and5.3 PDFp5; Section5.4/Table1 PDFp6",
+      "observations": ["Uses a 0.94 price threshold for near-certain trades. Table1 reports $15.32M winning-side profit and $38.71M false-positive losses, net -$23.40M in its classified sample."],
+      "limitations": ["Successful-regime classification uses eventual winner and final below-threshold time, with a lifetime-based exclusion. These ex-post conditions cannot be online entry rules. Aggregate account PnL is not our strategy return."],
+      "applicability": "Supports including false convergence and losses. Our fixed-horizon favorite rule is an explicitly different adaptation, never an exact replication.",
+      "local_artifacts": ["actionable_signals_metadata.html", "actionable_signals_2026.pdf", "actionable_signals_2026.pdf.txt", "actionable-review-3-3.png", "actionable-review-6-6.png"]
+    },
+    {
+      "id": "jia_sun_2026_smart_money",
+      "title": "Beyond Profit Rankings: Identifying, Understanding, and Evaluating Smart Money in Prediction Markets",
+      "authors": ["Huaiyu Jia", "Shuo Sun"],
+      "url": "https://arxiv.org/abs/2610.34754",
+      "full_text_url": "https://arxiv.org/html/2610.34754v1",
+      "posted_date": "2026-10-26",
+      "version_date": "2026-10-26",
+      "version": "v1",
+      "publication_status": "arXiv preprint; manuscript conference header is not independent proof of acceptance",
+      "coverage": "Full HTML/PDF available; Sections3.2 and4.5-4.6 reviewed.",
+      "section": "Sections4.5.1-4.6 PDFp7; Appendix6.3",
+      "observations": ["Follower orders have price, latency, depth and fee constraints. Reported positive paper PnL depends heavily on one unmatched trade; matched closed paper/live trades lose similarly."],
+      "limitations": ["Short, small live sample does not establish sustained profitability. Wallet inventory, source trades and contemporaneous executable books are required."],
+      "applicability": "Deferred: coarse outcome prices cannot support valid wallet selection or copy-trading execution. Useful execution-cost and concentration checks.",
+      "local_artifacts": ["smart_money_2610.34754v1.html", "smart_money_2610.34754v1.pdf", "smart_money_2610.34754v1.pdf.txt"]
+    },
+    {
+      "id": "cardozo_rivero_2026_flb",
+      "title": "The Favorite-Longshot Bias in Prediction Markets: Evidence from Polymarket",
+      "authors": ["Marcos Cardozo", "José Ignacio Rivero-Wildemauwe"],
+      "url": "https://arxiv.org/abs/2609.12878",
+      "full_text_url": "https://arxiv.org/html/2609.12878v1",
+      "posted_date": "2026-09-11",
+      "version_date": "2026-09-11",
+      "version": "v1",
+      "publication_status": "arXiv preprint",
+      "coverage": "Full HTML/PDF available; measurement, aggregation, category and short-horizon methods/results reviewed.",
+      "section": "Section2.3 Eq1 PDFpp7-8; Section2.4 PDFp10; Section5.2 PDFpp21-22; Table9 PDFp20",
+      "observations": ["Main tails: p<0.10 and p>=0.90; terminal purchase return is (y-p)/p, excluding fees and annualization. Longshot conclusions depend materially on event versus contract aggregation."],
+      "limitations": ["Section5.2 explicitly distinguishes later transaction marks from executable sale prices. Its terminal return is hypothetical holding-to-resolution, not necessarily realized wallet PnL."],
+      "applicability": "Favorite p=0.90-0.97 with delayed entry and fixed24h exit is an adaptation. Report parent-event concentration and cost scenarios; do not transplant terminal returns.",
+      "local_artifacts": ["favorite_longshot_2609.12878v1.html", "favorite_longshot_2609.12878v1.pdf", "favorite_longshot_2609.12878v1.pdf.txt"]
+    },
+    {
+      "id": "tsang_yang_2026_shocks",
+      "title": "Political Shocks and Price Discovery in Prediction Markets: Evidence from the 2024 U.S. Presidential Election",
+      "authors": ["Kwok Ping Tsang", "Zichao Yang"],
+      "url": "https://arxiv.org/abs/2603.03152",
+      "full_text_url": "https://arxiv.org/html/2603.03152v4",
+      "posted_date": "2026-03-03",
+      "version_date": "2026-07-18",
+      "version": "v4",
+      "publication_status": "arXiv preprint",
+      "coverage": "Full v4 HTML available; data construction and Section5 results reviewed. Earlier v1 retained only as an explicitly superseded downloaded source.",
+      "section": "Section2; Section5 Price Adjustment After Political Shocks, Figures5-6; Sections5.1-5.3",
+      "observations": ["Different shocks in the same market show reversal, persistent repricing or little net change despite heavy trading."],
+      "limitations": ["Three political episodes are not a general momentum or reversal trading rule. Linked outcomes, event timestamps and detailed trades differ from our coarse sample."],
+      "applicability": "Motivates testing both continuation and reversal as new hypotheses, with no claim that its findings identify our thresholds or transfer across categories.",
+      "local_artifacts": ["political_shocks_2603.03152v4.html", "political_shocks_2603.03152v4.txt"]
+    },
+    {
+      "id": "dubach_2026_microstructure",
+      "title": "The Anatomy of a Decentralized Prediction Market: Microstructure Evidence from the Polymarket Order Book",
+      "authors": ["Philipp D. Dubach"],
+      "url": "https://arxiv.org/abs/2604.24366",
+      "full_text_url": "https://arxiv.org/html/2604.24366v2",
+      "posted_date": "2026-04-27",
+      "version_date": "2026-05-14",
+      "version": "v2",
+      "publication_status": "arXiv preprint",
+      "coverage": "Full HTML/PDF available; Sections5.1,7.1-7.4,9.4 reviewed.",
+      "section": "Section5.1 PDFp7; Section7.1 PDFp12; Section9.4 PDFp15",
+      "observations": ["Documents market-dependent spreads and limitations of inferred trade direction; replication package excludes the large raw order-book archive."],
+      "limitations": ["Coarse price observations do not recover bid/ask depth or aggressor identity. Metadata dates differ: arXivv2 May14, PDFtitlepage May15, HTMLbody August24; pin downloaded hashes and avoid claiming a later verified revision."],
+      "applicability": "Use explicit adverse per-share cost stresses, and describe our calculations as price-mark scenarios rather than order-book-validated fills.",
+      "local_artifacts": ["microstructure_2604.24366v2.html", "microstructure_2604.24366v2.pdf", "microstructure_2604.24366v2.pdf.txt"]
+    }
+  ],
+  "screened_leads": [
+    {
+      "title": "Two-Way Price Discovery Between a Cryptocurrency-Based Prediction Market and Federal Funds Futures: Evidence from FOMC Decisions",
+      "authors": ["Marcus Alexis Giannopoulos", "Giovanni Millo"],
+      "url": "https://www.mdpi.com/2227-7390/14/21/4071",
+      "publication_date": "2026-11-06",
+      "coverage": "Primary full-text methods and Data Availability read via web; local download403.",
+      "reason_deferred": "Sections4.1/4.7 require aligned fresh futures ticks; Data Availability lists commercial Databento data. We have not obtained a free substitute. Paper does not establish independent Polymarket leadership."
+    },
+    {
+      "title": "Contract-level Informational Efficiency in Prediction Markets: Measurable Ex Post, Not Predictable Ex Ante",
+      "authors": ["Cristina Bixhili"],
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7673098",
+      "written_date": "2026-10-26",
+      "posted_date": "2026-11-04",
+      "coverage": "Primary indexed abstract only; direct page403; full text not reviewed.",
+      "reason_deferred": "Negative contrarian/momentum claims concern a small Kalshi event sample, with unverified full methods. Context only, not a verified reproduction specification."
+    },
+    {
+      "title": "Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets",
+      "authors": ["Oriol Saguillo", "Vahid Ghafouri", "Lucianna Kiffer", "Guillermo Suarez-Tangil"],
+      "url": "https://arxiv.org/abs/2508.03474",
+      "posted_date": "2025-08-05",
+      "coverage": "Primary abstract and metadata reviewed only.",
+      "reason_deferred": "Historical arbitrage requires synchronized executable prices/depth, joint outcome semantics and collateral operations. Unsynchronized coarse marks cannot establish risk-free profit."
+    }
+  ],
+  "tested_rule_classification": {
+    "favorite_24h": "Paper-inspired adaptation; 0.90-0.97 threshold band and24h exit are our frozen choices, not a claimed exact replication.",
+    "momentum_24h": "New exploratory hypothesis; previous24h probability increase of at least0.05, not a paper-proven strategy.",
+    "reversal_24h": "New exploratory hypothesis; previous24h decrease of at least0.05, not a direct test of the excess-volatility paper."
+  },
+  "hard_requirements": [
+    "Use only past observations for decisions and strictly later observations for entries; exclude special terminal points from trading prices.",
+    "Do not infer settlement time from chart endpoints, expected end dates, a high probability or today's resolved flag.",
+    "Report missing qualifying exits rather than selecting only completed winners; retain coverage attrition and event concentration.",
+    "No exact fee/depth claim without corresponding historical inputs. Cost stresses are assumptions, not verified venue costs.",
+    "Separate exploratory price-mark outcomes from executable portfolio returns and from papers' findings.",
+    "Do not access the existing sealed ETF2024-2025 holdout. Literature discussing2024 is not use of that held-out dataset."
+  ]
+}

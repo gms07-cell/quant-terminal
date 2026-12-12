@@ -1,0 +1,11 @@
+{
+  "schema": "campaign2-prospective-economic-freeze-v1",
+  "frozen_at_utc": "2026-11-29T02:09:07.027927+00:00",
+  "spec_sha256": "6a7ead549b0a3ea41113ecdeb758e2da474984ebb380e71b115a556162700a56",
+  "original_spec_sha256": "6e2bba70ac50e2dee9511694459b6584c7b662482075430f4e4d2bcc2d0dba34",
+  "unchanged_design": true,
+  "unchanged_catalogue": true,
+  "capture_started": false,
+  "financial_results_inspected": false,
+  "normal_session_id": "seoul-informative-window-v3-01"
+}

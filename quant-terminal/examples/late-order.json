@@ -1,0 +1,16 @@
+{
+  "initial_cash": "10",
+  "max_book_age_ns": 2000000000,
+  "fee_max_age_ns": 100000000000,
+  "end_ns": 40000000000,
+  "orders": [
+    {
+      "id": "buy-after-five-seconds",
+      "token_id": "YES",
+      "side": "buy",
+      "quantity": "6",
+      "decision_ns": 1000000000,
+      "arrival_ns": 6000000000
+    }
+  ]
+}

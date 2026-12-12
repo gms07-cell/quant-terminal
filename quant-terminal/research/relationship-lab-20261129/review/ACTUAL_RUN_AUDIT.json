@@ -1,0 +1,40 @@
+{
+  "artifact_integrity": "verified",
+  "at": "2026-11-29T15:00:47.347725+00:00",
+  "base_case_block_categories": {
+    "assumed_order_constraint_block": 16,
+    "both_missing_and_constraints": 80,
+    "missing_or_invalid_decision_book": 3376
+  },
+  "base_cases": 3472,
+  "conclusion": "All fixed scenarios failed eligibility before submission. This provides no positive edge and no negative strategy-performance evidence; do not discard relationship families because inputs were missing.",
+  "event_block_categories": {
+    "cpi-20261110": {
+      "assumed_order_constraint_block": 4,
+      "missing_or_invalid_decision_book": 2060
+    },
+    "employment-20261106": {
+      "assumed_order_constraint_block": 4,
+      "missing_or_invalid_decision_book": 1004
+    },
+    "fomc-20261028": {
+      "assumed_order_constraint_block": 8,
+      "both_missing_and_constraints": 80,
+      "missing_or_invalid_decision_book": 312
+    }
+  },
+  "expected_and_actual_cases": 20832,
+  "finite_catalogue_exact": true,
+  "lifecycle": "verification_6ab6253de74a",
+  "paid_services": false,
+  "protected_changes": [],
+  "protected_files_checked": 34302,
+  "real_orders": 0,
+  "release_changes": [],
+  "release_pins_checked": 23,
+  "result_sha256": "56519b28ed17243b505e4c4d5f186b1624a4608ff52ba62188428ef8a31ee847",
+  "run_id": "relationship-20261129-v1",
+  "schema": "relationship-independent-actual-audit-v1",
+  "verdict": "DATA_BLOCKED_NO_ECONOMIC_TEST_EXECUTED",
+  "zero_inventory_cost_fee_and_no_execution_verified": true
+}

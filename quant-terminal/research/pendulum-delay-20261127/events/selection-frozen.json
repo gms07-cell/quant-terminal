@@ -1,0 +1,33 @@
+{
+  "frozen_at_utc": "2026-11-27T17:32:35.673455+00:00",
+  "selection_basis": "Three scheduled official US macro announcements after v3.1 October launch; no Polymarket prices or archive records inspected for event selection. Outcomes may be visible in official source search, not selection criteria.",
+  "candidates": [
+    {
+      "id": "fomc-20261028",
+      "date": "2026-10-28",
+      "official_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+      "id": "employment-20261106",
+      "date": "2026-11-06",
+      "official_source": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+    },
+    {
+      "id": "cpi-20261110",
+      "date": "2026-11-10",
+      "official_source": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+    }
+  ],
+  "fallback_rule": "If a candidate lacks source-time/content/rule-matched market or archive availability, retain as blocked and use only the 2026-11-25 BEA PCE release as availability-only fallback. Never replace because returns or price response are unattractive.",
+  "delays_seconds": [
+    5,
+    10,
+    30,
+    60
+  ],
+  "constraints": [
+    "free",
+    "no real trades",
+    "historical declared publication times are not first-receipt evidence"
+  ]
+}

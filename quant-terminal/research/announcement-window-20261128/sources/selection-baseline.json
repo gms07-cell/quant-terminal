@@ -1,0 +1,449 @@
+{
+  "schema": "awc-source-state-v1",
+  "valid": true,
+  "station": "RKSI",
+  "city_date": "2026-11-29",
+  "source_sha256": "be0a4997e77d5e0660f2c5eed03a9eb69e630c78dda46ab8fbbd29660ee17546",
+  "raw_source_sha256": "01d394a4c4a7187b03ec319b17818a032b3259e6f5b0469d14ad4d04bb2ad868",
+  "received_ms": 1795908030654,
+  "received_monotonic_ns": 2777293611815708,
+  "request_started_ms": 1795908030611,
+  "known_max": 3,
+  "reports": {
+    "RKSI:1795906800000": {
+      "observation_id": "RKSI:1795906800000",
+      "observed_ms": 1795906800000,
+      "raw_text": "METAR RKSI 282300Z 30003KT 250V340 CAVOK 01/M07 Q1029 NOSIG",
+      "report_sha256": "04b79528c715f3a4592542039656923c665ad10a400bb1688ec957dc298777ff",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795907071728,
+      "is_correction": false
+    },
+    "RKSI:1795905000000": {
+      "observation_id": "RKSI:1795905000000",
+      "observed_ms": 1795905000000,
+      "raw_text": "METAR RKSI 282230Z 03002KT CAVOK 00/M08 Q1029 NOSIG",
+      "report_sha256": "11a8bc170591bd70780dcdbc4593d300c950b261689d2f312474abb62445ade9",
+      "temperature_c": "0",
+      "rounded_temperature": 0,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795905274830,
+      "is_correction": false
+    },
+    "RKSI:1795903200000": {
+      "observation_id": "RKSI:1795903200000",
+      "observed_ms": 1795903200000,
+      "raw_text": "METAR RKSI 282200Z 33004KT CAVOK 01/M08 Q1028 NOSIG",
+      "report_sha256": "36ee57139f113db01218d76152bfc12e1f08c3983d1af8e48a1428ffa1285082",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795903482012,
+      "is_correction": false
+    },
+    "RKSI:1795901400000": {
+      "observation_id": "RKSI:1795901400000",
+      "observed_ms": 1795901400000,
+      "raw_text": "METAR RKSI 282130Z 33010KT CAVOK 01/M09 Q1028 NOSIG",
+      "report_sha256": "e4dd696ccdaaee179c98fd8f3a518e04120354505595575a31426360791cdb0a",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795901673262,
+      "is_correction": false
+    },
+    "RKSI:1795899600000": {
+      "observation_id": "RKSI:1795899600000",
+      "observed_ms": 1795899600000,
+      "raw_text": "METAR RKSI 282100Z 34010KT CAVOK 01/M08 Q1028 NOSIG",
+      "report_sha256": "2b5958df1c7033402bbf56c38c081d7dc850d8cbdf20f8eea3ad9abfc84f6f73",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795899865345,
+      "is_correction": false
+    },
+    "RKSI:1795897800000": {
+      "observation_id": "RKSI:1795897800000",
+      "observed_ms": 1795897800000,
+      "raw_text": "METAR RKSI 282030Z 34011KT CAVOK 01/M08 Q1027 NOSIG",
+      "report_sha256": "234095e8e9e865b451d689ed5ca9a12a3f7a623c667dcbb2bd7e326356e125d8",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795898069541,
+      "is_correction": false
+    },
+    "RKSI:1795896000000": {
+      "observation_id": "RKSI:1795896000000",
+      "observed_ms": 1795896000000,
+      "raw_text": "METAR RKSI 282000Z 33013KT CAVOK 01/M08 Q1027 NOSIG",
+      "report_sha256": "b2a58074e3ec75deac16ed05adc58c3066426d620068e9bc1c94dc9ffb8c9152",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795896270049,
+      "is_correction": false
+    },
+    "RKSI:1795894200000": {
+      "observation_id": "RKSI:1795894200000",
+      "observed_ms": 1795894200000,
+      "raw_text": "METAR RKSI 281930Z 33010KT CAVOK 01/M06 Q1027 NOSIG",
+      "report_sha256": "b991b24eda7923f887a49481020067f1cd66896546d16d4e7234db9d4aa56bd1",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795894471337,
+      "is_correction": false
+    },
+    "RKSI:1795892400000": {
+      "observation_id": "RKSI:1795892400000",
+      "observed_ms": 1795892400000,
+      "raw_text": "METAR RKSI 281900Z 32008KT CAVOK 00/M06 Q1026 NOSIG",
+      "report_sha256": "67ba14e74480609a7d84bc38b9a10b0f1fc62712d5d86e9c6c813472c9dcd1b7",
+      "temperature_c": "0",
+      "rounded_temperature": 0,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795892670490,
+      "is_correction": false
+    },
+    "RKSI:1795890600000": {
+      "observation_id": "RKSI:1795890600000",
+      "observed_ms": 1795890600000,
+      "raw_text": "METAR RKSI 281830Z 33008KT CAVOK 01/M06 Q1026 NOSIG",
+      "report_sha256": "83a6ffd742b79361f840794b05a75bccc535d508697c9944dfba26c48ffb4ecc",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795890875834,
+      "is_correction": false
+    },
+    "RKSI:1795888800000": {
+      "observation_id": "RKSI:1795888800000",
+      "observed_ms": 1795888800000,
+      "raw_text": "METAR RKSI 281800Z 33013KT 300V360 CAVOK 01/M05 Q1026 NOSIG",
+      "report_sha256": "6f7e63291a113b5bf5068b8290f5450db302343e63ff7296f837e7e6bcb4a915",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795889078328,
+      "is_correction": false
+    },
+    "RKSI:1795887000000": {
+      "observation_id": "RKSI:1795887000000",
+      "observed_ms": 1795887000000,
+      "raw_text": "METAR RKSI 281730Z 31012KT CAVOK 01/M06 Q1026 NOSIG",
+      "report_sha256": "acfe9290a0260f8788325a29e59793a9120968927da73f6b807ca4f3bf77723c",
+      "temperature_c": "1",
+      "rounded_temperature": 1,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795887272225,
+      "is_correction": false
+    },
+    "RKSI:1795885200000": {
+      "observation_id": "RKSI:1795885200000",
+      "observed_ms": 1795885200000,
+      "raw_text": "METAR RKSI 281700Z 32016KT 290V350 9999 FEW040 02/M06 Q1025 NOSIG",
+      "report_sha256": "7f9d24d098acb497dd9e3d6705fbc41fa81261dbea786c62fedcb61d8cb274df",
+      "temperature_c": "2",
+      "rounded_temperature": 2,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795885499416,
+      "is_correction": false
+    },
+    "RKSI:1795883400000": {
+      "observation_id": "RKSI:1795883400000",
+      "observed_ms": 1795883400000,
+      "raw_text": "METAR RKSI 281630Z 31011KT 9999 FEW040 02/M05 Q1025 NOSIG",
+      "report_sha256": "9250ac658e5ed4c4e1abf924a51be119f41d90ad7dde698f5611d2eb39162255",
+      "temperature_c": "2",
+      "rounded_temperature": 2,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795883678908,
+      "is_correction": false
+    },
+    "RKSI:1795881600000": {
+      "observation_id": "RKSI:1795881600000",
+      "observed_ms": 1795881600000,
+      "raw_text": "METAR RKSI 281600Z 32017KT 9999 FEW045 02/M05 Q1024 NOSIG",
+      "report_sha256": "7b7d7b7ad3d6c1b0c251cb0b87d79cc54ef885ef96116d52af8641888ef75124",
+      "temperature_c": "2",
+      "rounded_temperature": 2,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795881861411,
+      "is_correction": false
+    },
+    "RKSI:1795879800000": {
+      "observation_id": "RKSI:1795879800000",
+      "observed_ms": 1795879800000,
+      "raw_text": "METAR RKSI 281530Z 32014KT 9999 FEW045 02/M05 Q1024 NOSIG",
+      "report_sha256": "7a2b3f025d4ab3f2daf7978057405bb355d74246db4659d67e1b80f27e583e45",
+      "temperature_c": "2",
+      "rounded_temperature": 2,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795880068481,
+      "is_correction": false
+    },
+    "RKSI:1795878000000": {
+      "observation_id": "RKSI:1795878000000",
+      "observed_ms": 1795878000000,
+      "raw_text": "METAR RKSI 281500Z 32017KT 9999 FEW045 03/M05 Q1024 NOSIG",
+      "report_sha256": "5ca9c672aeed5cafee0391625916f1a7eda098145ef0b6f47c8266cac416358f",
+      "temperature_c": "3",
+      "rounded_temperature": 3,
+      "temperature_unit": "C",
+      "temperature_basis": "whole_C_body_fallback",
+      "provider_receipt_ms": 1795878277913,
+      "is_correction": false
+    }
+  },
+  "version_hashes": {
+    "RKSI:1795906800000": [
+      "04b79528c715f3a4592542039656923c665ad10a400bb1688ec957dc298777ff"
+    ],
+    "RKSI:1795905000000": [
+      "11a8bc170591bd70780dcdbc4593d300c950b261689d2f312474abb62445ade9"
+    ],
+    "RKSI:1795903200000": [
+      "36ee57139f113db01218d76152bfc12e1f08c3983d1af8e48a1428ffa1285082"
+    ],
+    "RKSI:1795901400000": [
+      "e4dd696ccdaaee179c98fd8f3a518e04120354505595575a31426360791cdb0a"
+    ],
+    "RKSI:1795899600000": [
+      "2b5958df1c7033402bbf56c38c081d7dc850d8cbdf20f8eea3ad9abfc84f6f73"
+    ],
+    "RKSI:1795897800000": [
+      "234095e8e9e865b451d689ed5ca9a12a3f7a623c667dcbb2bd7e326356e125d8"
+    ],
+    "RKSI:1795896000000": [
+      "b2a58074e3ec75deac16ed05adc58c3066426d620068e9bc1c94dc9ffb8c9152"
+    ],
+    "RKSI:1795894200000": [
+      "b991b24eda7923f887a49481020067f1cd66896546d16d4e7234db9d4aa56bd1"
+    ],
+    "RKSI:1795892400000": [
+      "67ba14e74480609a7d84bc38b9a10b0f1fc62712d5d86e9c6c813472c9dcd1b7"
+    ],
+    "RKSI:1795890600000": [
+      "83a6ffd742b79361f840794b05a75bccc535d508697c9944dfba26c48ffb4ecc"
+    ],
+    "RKSI:1795888800000": [
+      "6f7e63291a113b5bf5068b8290f5450db302343e63ff7296f837e7e6bcb4a915"
+    ],
+    "RKSI:1795887000000": [
+      "acfe9290a0260f8788325a29e59793a9120968927da73f6b807ca4f3bf77723c"
+    ],
+    "RKSI:1795885200000": [
+      "7f9d24d098acb497dd9e3d6705fbc41fa81261dbea786c62fedcb61d8cb274df"
+    ],
+    "RKSI:1795883400000": [
+      "9250ac658e5ed4c4e1abf924a51be119f41d90ad7dde698f5611d2eb39162255"
+    ],
+    "RKSI:1795881600000": [
+      "7b7d7b7ad3d6c1b0c251cb0b87d79cc54ef885ef96116d52af8641888ef75124"
+    ],
+    "RKSI:1795879800000": [
+      "7a2b3f025d4ab3f2daf7978057405bb355d74246db4659d67e1b80f27e583e45"
+    ],
+    "RKSI:1795878000000": [
+      "5ca9c672aeed5cafee0391625916f1a7eda098145ef0b6f47c8266cac416358f"
+    ]
+  },
+  "rejected_reports": [
+    {
+      "raw_text": "METAR RKSI 281430Z 32019KT 9999 SCT045 03/M05 Q1023 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281400Z 32020KT 9999 BKN045 04/M04 Q1022 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281330Z 33018KT 9999 BKN045 04/M04 Q1022 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281300Z 32018KT 9999 BKN040 05/M04 Q1022 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281230Z 32022KT 9999 BKN040 05/M05 Q1021 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281200Z 32019KT 9999 BKN040 04/M03 Q1021 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281130Z 30020KT 9999 SCT035 05/M03 Q1021 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281100Z 31020G31KT 9999 SCT035 05/M03 Q1020 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281030Z 31021KT 9999 FEW035 05/M03 Q1020 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 281000Z 31019KT 9999 FEW035 05/M03 Q1019 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280930Z 31020KT 9999 FEW035 05/M02 Q1018 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280900Z 31019KT 9999 FEW035 05/M03 Q1018 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280830Z 31018KT 9999 FEW040 05/M03 Q1017 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280800Z 31018KT 9999 FEW040 06/M02 Q1017 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280730Z 31016KT 9999 FEW045 06/M03 Q1016 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280700Z 31016KT 9999 FEW045 07/M04 Q1016 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280630Z 30016G32KT 9999 FEW045 07/M03 Q1015 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280600Z 31017KT CAVOK 08/M03 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280530Z 31018KT 9999 FEW040 08/M04 Q1015 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280500Z 31019KT 9999 SCT045 08/M01 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280430Z 31016G28KT 9999 FEW045 09/M03 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280400Z 30017G29KT 9999 FEW040 SCT070 09/M02 Q1015 WS R16L R34R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280330Z 31017KT 9999 FEW035 SCT070 08/M01 Q1015 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280300Z 31017KT 9999 FEW035 BKN070 09/M00 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280230Z 31018G28KT CAVOK 09/M00 Q1015 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280200Z 31017KT CAVOK 09/00 Q1015 WS R16L R34R R16R R34L NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280130Z 32017KT CAVOK 09/02 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280100Z 31015KT CAVOK 08/01 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280030Z 30013KT CAVOK 09/02 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 280000Z 32009KT CAVOK 09/01 Q1015 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272330Z 32007KT CAVOK 08/01 Q1014 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272300Z 32006KT CAVOK 07/M00 Q1014 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272230Z 32006KT CAVOK 06/M01 Q1014 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272200Z 32006KT CAVOK 07/00 Q1014 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272130Z 33008KT CAVOK 08/01 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272100Z 32008KT CAVOK 08/01 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272030Z 33008KT CAVOK 08/02 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 272000Z 32010KT CAVOK 08/02 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 271930Z 31011KT CAVOK 09/02 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 271900Z 29009KT CAVOK 09/02 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 271830Z 30008KT CAVOK 09/03 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 271800Z 28010KT CAVOK 09/03 Q1013 NOSIG",
+      "reason": "outside station local day"
+    },
+    {
+      "raw_text": "METAR RKSI 271730Z 28010KT CAVOK 09/03 Q1014 NOSIG",
+      "reason": "outside station local day"
+    }
+  ],
+  "baseline_only": true,
+  "full_day_coverage_verified": false,
+  "observed_routine_count": 17,
+  "no_global_publication_claim": true
+}

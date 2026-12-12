@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "bundle_manifest_sha256": "7e4d6bdebe82b3ada3fba28e795f1aaf88621e417919f1ff56914d7f6f5abf69",
+    "bundle_path": "output/prediction-pendulum/bundles/macro-three-v1",
+    "reuse_classification": "retrospective_development_previously_inspected_roster",
+    "roster_path": "output/prediction-pendulum/runs/pendulum-20261127T174602-c280d73e/spec.json",
+    "roster_sha256": "9e5dfe3ec6d37fa0794996181a522f9774342b46dafa4316d5e76abff672359a",
+    "window_after_ms": 130000,
+    "window_before_ms": 60000
+  },
+  "capture": {
+    "book_interval_seconds": 2,
+    "duration_seconds": 600,
+    "max_bytes": 32000000,
+    "source_interval_seconds": 5
+  },
+  "frozen_at_utc": "2026-11-27T19:08:11.655740+00:00",
+  "schema": "prediction-lab/announcement-fill-spec-v1",
+  "simulation": {
+    "cancel_latency_ms": 1000,
+    "cancel_send_offset_ms": -5000,
+    "capital_per_market": "1000",
+    "entry_offset_ms": -60000,
+    "extra_cost_per_share": [
+      "0",
+      "0.005"
+    ],
+    "fee_rates": [
+      "0",
+      "0.01",
+      "0.05",
+      "0.07"
+    ],
+    "hedge_latencies_seconds": [
+      0,
+      1,
+      5,
+      10
+    ],
+    "hold_end_offset_ms": 60000,
+    "markout_horizons_seconds": [
+      5,
+      10,
+      30,
+      60
+    ],
+    "max_book_age_ms": 5000,
+    "max_book_skew_ms": 2000,
+    "placement_latency_ms": 1000,
+    "policies": [
+      "hold",
+      "cancel_before"
+    ],
+    "queue_modes": [
+      "displayed_ahead",
+      "zero_ahead"
+    ],
+    "quote_metadata_policy": "conditional_when_unverified",
+    "quote_size": "10",
+    "trade_side_modes": [
+      "verified_only",
+      "assume_raw_side_is_aggressor",
+      "assume_raw_side_is_maker"
+    ]
+  }
+}

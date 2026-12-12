@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0c0f12">
+  <title>Prediction Lab · Quant Terminal</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/lab.css">
+</head>
+<body>
+  <a class="skip-link" href="#lab-workspace">Skip to lab</a>
+  <header class="app-header lab-header">
+    <a class="brand" href="/#research"><span class="brand-mark">Q<span>T</span></span><span>QUANT <b>TERMINAL</b></span></a>
+    <nav aria-label="Lab navigation"><a href="/#research">Research</a><a href="/lab.html" aria-current="page">Prediction lab</a><a href="#capabilities">Capabilities</a></nav>
+    <span class="lab-mode">LOCAL · NO REAL ORDERS</span>
+  </header>
+  <main id="lab-workspace" tabindex="-1">
+    <div class="workspace-heading"><div><h1>Prediction lab</h1><p>Trace the source, inspect the book, reconcile the simulation.</p></div><button id="reload">Reload evidence</button></div>
+    <p id="lab-status" role="status" aria-live="polite">Reading local evidence…</p>
+    <section class="panel" id="collection" aria-label="Current collection reliability"><div class="lab-pad">Reading collection status…</div></section>
+    <div id="summary"></div>
+    <div class="lab-layout">
+      <aside class="panel lab-library" aria-label="Episode library"><div class="panel-header"><h2>Episodes</h2></div><div id="episodes"><p class="lab-pad muted">Loading episodes…</p></div><div class="lab-pad"><p class="muted">Recorded episodes and software fixtures are counted separately. A source baseline is not a new announcement.</p></div></aside>
+      <section class="panel lab-detail" aria-label="Selected episode"><div id="episode"><div class="lab-pad"><h2>Select an episode</h2><p>Inspect what was available at a specific moment, with exact source and rule provenance.</p></div></div></section>
+    </div>
+    <section class="panel lab-section" aria-labelledby="runs-title"><div class="panel-header"><h2 id="runs-title">Offline replay runs</h2><span class="muted">Fixed-action scenarios · simulated fills</span></div><div id="runs" class="lab-pad">Loading runs…</div><div id="run-detail"></div></section>
+    <section class="panel lab-section" id="capabilities" aria-labelledby="capabilities-title"><div class="panel-header"><h2 id="capabilities-title">Capabilities and remaining evidence</h2></div><div id="capability-content" class="lab-pad"></div></section>
+    <section class="panel lab-section" aria-labelledby="blockers-title"><div class="panel-header"><h2 id="blockers-title">Next acceptance gates</h2></div><div id="blockers" class="lab-pad"></div></section>
+  </main>
+  <script src="/lab.js" defer></script>
+</body>
+</html>

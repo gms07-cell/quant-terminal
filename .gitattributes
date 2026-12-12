@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Frozen inputs are compared byte for byte, including their line endings.
+quant-terminal/research/** -text
+*.png binary
+*.gz binary
